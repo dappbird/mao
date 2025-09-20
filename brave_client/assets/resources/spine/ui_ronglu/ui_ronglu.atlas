@@ -1,0 +1,27 @@
+
+ui_ronglu.png
+size: 144,182
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rl_di
+  rotate: false
+  xy: 2, 82
+  size: 102, 98
+  orig: 102, 98
+  offset: 0, 0
+  index: -1
+rl_guo
+  rotate: false
+  xy: 2, 2
+  size: 74, 78
+  orig: 74, 78
+  offset: 0, 0
+  index: -1
+rl_huo
+  rotate: true
+  xy: 78, 8
+  size: 72, 64
+  orig: 72, 64
+  offset: 0, 0
+  index: -1

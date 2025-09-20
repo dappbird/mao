@@ -1,0 +1,97 @@
+
+monster_05.png
+size: 409,118
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huzi_01
+  rotate: false
+  xy: 253, 4
+  size: 59, 40
+  orig: 59, 40
+  offset: 0, 0
+  index: -1
+huzi_02
+  rotate: false
+  xy: 346, 56
+  size: 29, 23
+  orig: 29, 23
+  offset: 0, 0
+  index: -1
+jian
+  rotate: false
+  xy: 353, 81
+  size: 54, 35
+  orig: 54, 35
+  offset: 0, 0
+  index: -1
+jiao
+  rotate: true
+  xy: 377, 60
+  size: 19, 28
+  orig: 19, 28
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 2, 11
+  size: 105, 144
+  orig: 105, 144
+  offset: 0, 0
+  index: -1
+shou_l_01
+  rotate: false
+  xy: 259, 51
+  size: 45, 65
+  orig: 45, 65
+  offset: 0, 0
+  index: -1
+shou_l_02
+  rotate: false
+  xy: 314, 10
+  size: 37, 40
+  orig: 37, 40
+  offset: 0, 0
+  index: -1
+shou_r_01
+  rotate: false
+  xy: 148, 43
+  size: 45, 73
+  orig: 45, 73
+  offset: 0, 0
+  index: -1
+shou_r_02
+  rotate: false
+  xy: 214, 2
+  size: 37, 42
+  orig: 37, 42
+  offset: 0, 0
+  index: -1
+yan
+  rotate: false
+  xy: 148, 3
+  size: 64, 38
+  orig: 64, 38
+  offset: 0, 0
+  index: -1
+yan_b
+  rotate: true
+  xy: 306, 52
+  size: 64, 38
+  orig: 64, 38
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 353, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+zui
+  rotate: false
+  xy: 195, 46
+  size: 62, 70
+  orig: 62, 70
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,27 @@
+
+m61s02.png
+size: 301,117
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangqiu_01
+  rotate: false
+  xy: 224, 40
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+guangqiu_02
+  rotate: false
+  xy: 117, 10
+  size: 105, 105
+  orig: 105, 105
+  offset: 0, 0
+  index: -1
+guangqiu_03
+  rotate: false
+  xy: 2, 2
+  size: 113, 113
+  orig: 113, 113
+  offset: 0, 0
+  index: -1

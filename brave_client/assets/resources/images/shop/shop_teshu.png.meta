@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "6c1d2d87-14d7-478e-9196-cc97fb6fb5c7",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 141,
+  "height": 141,
+  "platformSettings": {},
+  "subMetas": {
+    "shop_teshu": {
+      "ver": "1.0.4",
+      "uuid": "33d70796-0f6d-4cf3-abf8-6d65ab1c9fe2",
+      "rawTextureUuid": "6c1d2d87-14d7-478e-9196-cc97fb6fb5c7",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 141,
+      "height": 141,
+      "rawWidth": 141,
+      "rawHeight": 141,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 62,
+      "borderRight": 66,
+      "subMetas": {}
+    }
+  }
+}

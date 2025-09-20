@@ -1,0 +1,13 @@
+
+tongguan.png
+size: 724,129
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/di
+  rotate: false
+  xy: 2, 2
+  size: 720, 125
+  orig: 720, 125
+  offset: 0, 0
+  index: -1

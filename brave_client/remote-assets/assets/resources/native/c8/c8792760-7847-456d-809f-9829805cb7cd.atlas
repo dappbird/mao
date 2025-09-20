@@ -1,0 +1,62 @@
+
+shouji.png
+size: 1477,191
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/shouji_01
+  rotate: false
+  xy: 1335, 2
+  size: 140, 187
+  orig: 140, 187
+  offset: 0, 0
+  index: -1
+images/shouji_02
+  rotate: false
+  xy: 795, 19
+  size: 182, 170
+  orig: 182, 170
+  offset: 0, 0
+  index: -1
+images/shouji_03
+  rotate: false
+  xy: 979, 21
+  size: 182, 168
+  orig: 182, 168
+  offset: 0, 0
+  index: -1
+images/shouji_04
+  rotate: false
+  xy: 601, 27
+  size: 192, 162
+  orig: 192, 162
+  offset: 0, 0
+  index: -1
+images/shouji_05
+  rotate: false
+  xy: 407, 26
+  size: 192, 163
+  orig: 192, 163
+  offset: 0, 0
+  index: -1
+images/sj_01
+  rotate: false
+  xy: 1163, 14
+  size: 170, 175
+  orig: 170, 175
+  offset: 0, 0
+  index: -1
+images/sj_02
+  rotate: false
+  xy: 206, 20
+  size: 199, 169
+  orig: 199, 169
+  offset: 0, 0
+  index: -1
+images/sj_03
+  rotate: false
+  xy: 2, 18
+  size: 202, 171
+  orig: 202, 171
+  offset: 0, 0
+  index: -1

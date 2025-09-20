@@ -1,0 +1,89 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "serve",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"--inspect",
+				"--inspect-port",
+				"9999",
+				"./app.js",
+			],
+			"isBackground": true,
+			"group": "none",
+			"options": {
+				"cwd": "${workspaceFolder}/dist",
+				"statusbar": {
+					"label": "$(play)启动服务器",
+					"tooltip": "node ./app.js",
+					"color": "#f5e400",
+				}
+			},
+			"dependsOn": [
+				"stop",
+			]
+		},
+		{
+			"label": "stop",
+			"type": "shell",
+			"command": "/bin/bash",
+			"args": [
+				"./cmd/stop.sh",
+			],
+			"isBackground": false,
+			"group": "none",
+			"options": {
+				"cwd": "${workspaceFolder}",
+				"statusbar": {
+					"label": "$(play)停止运行",
+					"color": "#f5e400",
+				}
+			}
+		},
+		{
+			"label": "copy-conf",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"./copy.js"
+			],
+			"isBackground": false,
+			"group": "build",
+			"options": {
+				"cwd": "${workspaceFolder}",
+				"statusbar": {
+					"label": "$(explorer-view-icon)复制配置",
+					"tooltip": "node ./copy.js",
+					"color": "#f5e400"
+				}
+			},
+		},
+		{
+			"label": "tsc-watch",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"tsc",
+				"--watch",
+			],
+			"isBackground": true,
+			"problemMatcher": [
+				"$tsc-watch"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"options": {
+				"cwd": "${workspaceFolder}",
+				"statusbar": {
+					"label": "$(watch)持续编译",
+					"tooltip": "tsc --watch",
+					"color": "#f5e400"
+				}
+			},
+		},
+	]
+}

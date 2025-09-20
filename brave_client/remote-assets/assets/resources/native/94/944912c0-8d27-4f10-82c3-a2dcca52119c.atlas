@@ -1,0 +1,27 @@
+
+huifu.png
+size: 272,175
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/guang
+  rotate: false
+  xy: 174, 2
+  size: 18, 171
+  orig: 18, 171
+  offset: 0, 0
+  index: -1
+images/huifu
+  rotate: false
+  xy: 2, 3
+  size: 170, 170
+  orig: 170, 170
+  offset: 0, 0
+  index: -1
+images/huifu_guang
+  rotate: false
+  xy: 194, 97
+  size: 76, 76
+  orig: 76, 76
+  offset: 0, 0
+  index: -1

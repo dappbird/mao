@@ -1,0 +1,27 @@
+
+yisutisheng.png
+size: 255,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/guang
+  rotate: false
+  xy: 2, 2
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+images/guangquan
+  rotate: false
+  xy: 176, 29
+  size: 77, 69
+  orig: 77, 69
+  offset: 0, 0
+  index: -1
+images/jiansu
+  rotate: false
+  xy: 100, 23
+  size: 74, 75
+  orig: 74, 75
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "12ae30c6-a634-4c85-9c70-751d2d4c82cd",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 9,
+  "height": 2,
+  "platformSettings": {},
+  "subMetas": {
+    "shop_huaxian": {
+      "ver": "1.0.4",
+      "uuid": "ff36ac78-cbf8-40e8-8005-2b28503da8b8",
+      "rawTextureUuid": "12ae30c6-a634-4c85-9c70-751d2d4c82cd",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 9,
+      "height": 2,
+      "rawWidth": 9,
+      "rawHeight": 2,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

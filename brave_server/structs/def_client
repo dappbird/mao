@@ -1,0 +1,10 @@
+
+class client_battle_effect_icon {				//客户端战斗特效图标
+	uint32				effect_id;				//buff id
+	int32				icon;					//图标
+	uint16 				actor_id;				//角色id
+	uint32				active_time;			//最近一次生效时间
+	uint32				create_time;			//产生时间
+	uint32				end_time;				//结束时间
+	uint32				config_id;				//配置id
+}

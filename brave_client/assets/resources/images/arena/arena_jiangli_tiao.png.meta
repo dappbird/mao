@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "8c011dbf-3438-4031-a6de-c284b95cd588",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1,
+  "height": 33,
+  "platformSettings": {},
+  "subMetas": {
+    "arena_jiangli_tiao": {
+      "ver": "1.0.4",
+      "uuid": "8cd76d86-d78c-4775-96dd-55bec11395fb",
+      "rawTextureUuid": "8c011dbf-3438-4031-a6de-c284b95cd588",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 1,
+      "height": 33,
+      "rawWidth": 1,
+      "rawHeight": 33,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,20 @@
+
+class mission {									//任务
+	map<uint8, mission_save_task>	save_task;	//统计任务
+	map<long, mission_status>		status;		//任务状态，excel配置的
+	map<long, mission_status>		trial_status;	//新兵试炼任务状态
+
+	long							dailyMissionUpdateTime;		//任务类型60的任务 数据更新时间
+	map<long, bool>					dailyMissionCompleted;	//任务类型60的任务的完成情况
+}
+
+
+class mission_save_task {						//统计类型任务
+	long				time;					//开始时间
+	map<uint32, long>	count;					//累计数量
+}
+
+
+class mission_status {							//任务状态
+	bool				is_get_reward;			//已领取
+}

@@ -1,0 +1,132 @@
+
+luolei.png
+size: 1550,686
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/skill_luolei_01
+  rotate: false
+  xy: 2, 344
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_02
+  rotate: false
+  xy: 2, 2
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_03
+  rotate: false
+  xy: 174, 344
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_04
+  rotate: false
+  xy: 174, 2
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_05
+  rotate: false
+  xy: 346, 344
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_06
+  rotate: false
+  xy: 346, 2
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_07
+  rotate: false
+  xy: 518, 344
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_08
+  rotate: false
+  xy: 518, 2
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_09
+  rotate: false
+  xy: 690, 344
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_10
+  rotate: false
+  xy: 690, 2
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_11
+  rotate: false
+  xy: 862, 344
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_12
+  rotate: false
+  xy: 862, 2
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_13
+  rotate: false
+  xy: 1034, 344
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_14
+  rotate: false
+  xy: 1034, 2
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_15
+  rotate: false
+  xy: 1206, 344
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_16
+  rotate: false
+  xy: 1206, 2
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_17
+  rotate: false
+  xy: 1378, 344
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1
+images/skill_luolei_18
+  rotate: false
+  xy: 1378, 2
+  size: 170, 340
+  orig: 170, 340
+  offset: 0, 0
+  index: -1

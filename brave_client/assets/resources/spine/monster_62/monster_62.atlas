@@ -1,0 +1,146 @@
+
+monster_62.png
+size: 847,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chibang_l_01
+  rotate: false
+  xy: 648, 6
+  size: 67, 91
+  orig: 67, 91
+  offset: 0, 0
+  index: -1
+chibang_r_01
+  rotate: true
+  xy: 553, 5
+  size: 72, 93
+  orig: 72, 93
+  offset: 0, 0
+  index: -1
+chujiao_l_01
+  rotate: true
+  xy: 298, 31
+  size: 16, 50
+  orig: 16, 50
+  offset: 0, 0
+  index: -1
+chujiao_r_01
+  rotate: false
+  xy: 423, 5
+  size: 47, 52
+  orig: 47, 52
+  offset: 0, 0
+  index: -1
+shenti_01
+  rotate: true
+  xy: 783, 207
+  size: 60, 62
+  orig: 60, 62
+  offset: 0, 0
+  index: -1
+shenti_02
+  rotate: false
+  xy: 363, 5
+  size: 58, 52
+  orig: 58, 52
+  offset: 0, 0
+  index: -1
+shou_l_01
+  rotate: false
+  xy: 281, 28
+  size: 15, 19
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+shou_l_02
+  rotate: false
+  xy: 310, 13
+  size: 10, 16
+  orig: 10, 16
+  offset: 0, 0
+  index: -1
+shou_r_01
+  rotate: false
+  xy: 281, 7
+  size: 13, 19
+  orig: 13, 19
+  offset: 0, 0
+  index: -1
+shou_r_02
+  rotate: false
+  xy: 296, 8
+  size: 12, 18
+  orig: 12, 18
+  offset: 0, 0
+  index: -1
+skill_01/m10
+  rotate: true
+  xy: 678, 119
+  size: 148, 103
+  orig: 148, 103
+  offset: 0, 0
+  index: -1
+skill_01/m30
+  rotate: true
+  xy: 573, 99
+  size: 168, 103
+  orig: 168, 103
+  offset: 0, 0
+  index: -1
+skill_01/m50
+  rotate: true
+  xy: 468, 79
+  size: 188, 103
+  orig: 188, 103
+  offset: 0, 0
+  index: -1
+skill_01/m70
+  rotate: true
+  xy: 363, 59
+  size: 208, 103
+  orig: 208, 103
+  offset: 0, 0
+  index: -1
+skill_01/m90
+  rotate: true
+  xy: 258, 49
+  size: 218, 103
+  orig: 218, 103
+  offset: 0, 0
+  index: -1
+skill_02/bing
+  rotate: false
+  xy: 2, 13
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1
+skill_02/guang
+  rotate: false
+  xy: 472, 2
+  size: 79, 75
+  orig: 79, 75
+  offset: 0, 0
+  index: -1
+yanjing
+  rotate: true
+  xy: 258, 11
+  size: 36, 21
+  orig: 36, 21
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 717, 17
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+zuiba_01
+  rotate: false
+  xy: 322, 15
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,13 @@
+
+jiguang.png
+size: 298,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/guangxian
+  rotate: false
+  xy: 2, 2
+  size: 294, 92
+  orig: 294, 92
+  offset: 0, 0
+  index: -1

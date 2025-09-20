@@ -1,0 +1,48 @@
+
+jinbishouji.png
+size: 568,196
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dianji
+  rotate: false
+  xy: 472, 100
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+guang
+  rotate: false
+  xy: 342, 66
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+guang_02
+  rotate: false
+  xy: 196, 7
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+guang_03
+  rotate: false
+  xy: 2, 2
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+xx
+  rotate: false
+  xy: 472, 36
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1
+xxg
+  rotate: true
+  xy: 196, 45
+  size: 149, 144
+  orig: 149, 144
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,69 @@
+
+huoshouji.png
+size: 182,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/hurt_huo_01
+  rotate: false
+  xy: 2, 110
+  size: 58, 52
+  orig: 58, 52
+  offset: 0, 0
+  index: -1
+images/hurt_huo_02
+  rotate: false
+  xy: 2, 56
+  size: 58, 52
+  orig: 58, 52
+  offset: 0, 0
+  index: -1
+images/hurt_huo_03
+  rotate: false
+  xy: 62, 110
+  size: 58, 52
+  orig: 58, 52
+  offset: 0, 0
+  index: -1
+images/hurt_huo_04
+  rotate: false
+  xy: 2, 2
+  size: 58, 52
+  orig: 58, 52
+  offset: 0, 0
+  index: -1
+images/hurt_huo_05
+  rotate: false
+  xy: 62, 56
+  size: 58, 52
+  orig: 58, 52
+  offset: 0, 0
+  index: -1
+images/hurt_huo_06
+  rotate: false
+  xy: 122, 110
+  size: 58, 52
+  orig: 58, 52
+  offset: 0, 0
+  index: -1
+images/hurt_huo_08
+  rotate: false
+  xy: 62, 2
+  size: 58, 52
+  orig: 58, 52
+  offset: 0, 0
+  index: -1
+images/hurt_huo_10
+  rotate: false
+  xy: 122, 56
+  size: 58, 52
+  orig: 58, 52
+  offset: 0, 0
+  index: -1
+images/hurt_huo_12
+  rotate: false
+  xy: 122, 2
+  size: 58, 52
+  orig: 58, 52
+  offset: 0, 0
+  index: -1

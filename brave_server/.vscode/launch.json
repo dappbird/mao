@@ -1,0 +1,181 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+     
+        // {
+        //     "name": "启动调试",
+        //     "program": "${workspaceFolder}/dist/app.js",
+        //     "request": "launch",
+        //     "skipFiles": [
+        //         "<node_internals>/**",
+        //         "node_modules/**",
+        //     ],
+        //     "type": "pwa-node",
+        //     "preLaunchTask": "copy-conf",
+        // },
+        // {
+        //     "name": "调试 Master",
+        //     "port": 9999,
+        //     "request": "attach",
+        //     "skipFiles": [
+        //         "<node_internals>/**"
+        //     ],
+        //     "type": "pwa-node"
+        // },
+        
+        {
+            "name": "调试 connector-1",
+            "address": "localhost",
+            "port": 3020,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+        {
+            "name": "调试 game-1",
+            "address": "localhost",
+            "port": 3040,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+        {
+            "name": "调试 data-1",
+            "address": "localhost",
+            "port": 3060,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+        {
+            "name": "调试 mysys-1",
+            "address": "localhost",
+            "port": 3080,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+        {
+            "name": "调试 battle-1",
+            "address": "localhost",
+            "port": 3100,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+        {
+            "name": "调试 chat-1",
+            "address": "localhost",
+            "port": 3120,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+        {
+            "name": "调试 chat-2",
+            "address": "localhost",
+            "port": 3121,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+        {
+            "name": "调试 chat-3",
+            "address": "localhost",
+            "port": 3122,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+        {
+            "name": "调试 chat_world-1",
+            "address": "localhost",
+            "port": 3140,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+        {
+            "name": "调试 sysloop-1",
+            "address": "localhost",
+            "port": 3160,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+        /**
+        
+        {
+            "address": "42.192.84.224",
+            "name": "调试 connector-1",
+            "localRoot": "${workspaceFolder}/dist",
+            "remoteRoot": "/dist",
+            "port": 3020,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+        {
+            "address": "42.192.84.224",
+            "name": "调试 game-1",
+            "localRoot": "${workspaceFolder}/dist",
+            "remoteRoot": "/dist",
+            "port": 3040,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+        {
+            "address": "42.192.84.224",
+            "name": "调试 data-1",
+            "localRoot": "${workspaceFolder}/dist",
+            "remoteRoot": "/dist",
+            "port": 3060,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+         {
+            "address": "42.192.84.224",
+            "name": "调试 sysutils-1",
+            "localRoot": "${workspaceFolder}/dist",
+            "remoteRoot": "/dist",
+            "port": 3080,
+            "request": "attach",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "type": "pwa-node"
+        },
+        */
+    ]
+}

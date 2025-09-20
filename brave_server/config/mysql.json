@@ -1,0 +1,16 @@
+{
+    "development": {
+        "host": "127.0.0.1",
+        "port": "3306",
+        "database": "brave",
+        "user": "root",
+        "password": "123456"
+    },
+    "production": {
+        "host": "120.26.68.58",
+        "port": "3306",
+        "database": "brave",
+        "user": "root",
+        "password": "brave_V587."
+    }
+}

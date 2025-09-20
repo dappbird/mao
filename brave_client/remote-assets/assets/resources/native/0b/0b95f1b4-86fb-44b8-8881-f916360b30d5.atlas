@@ -1,0 +1,20 @@
+
+jihuofaguang.png
+size: 278,153
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/guang
+  rotate: false
+  xy: 2, 23
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+images/guang_a
+  rotate: true
+  xy: 132, 2
+  size: 149, 144
+  orig: 149, 144
+  offset: 0, 0
+  index: -1

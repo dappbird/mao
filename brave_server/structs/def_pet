@@ -1,0 +1,33 @@
+
+
+class pet_manager {								//宠物管理
+	uint16				bag_level;				//背包等级
+	map<uint32, pet>	pet;					//宠物表
+	map<uint32, int8>	fighting;				//出战宠物<id, pos> pos从1开始，0代表没上
+	list<uint32>		owned;					//拥有的配置id
+}
+
+
+
+class pet {										//宠物
+	uint32				pet_id;					//宠物id
+	bool				lock;					//锁定
+	int8				fight_pos;				//上阵位置 >0, == 0-没有上阵
+	int8				arena_pos;				//竞技场阵位 >0, == 0-没有上阵
+	uint8				quality;				//品质
+	uint32				config_id;				//配置表id
+	uint16				pet_level;				//宠物等级
+	uint16				wake_level;				//觉醒等级
+	uint16				evolution_level;		//进阶等级
+	uint32				rune4;					//技能符文4
+	uint32				rune5;					//技能符文5
+}
+
+
+
+//以下开始为快照------------------------------------------------------------------------------------
+
+
+class pet_manager_snapshot {						//宠物管理
+	map<uint32, pet>	fighting_pet;				//出战宠物，特殊不一样
+}

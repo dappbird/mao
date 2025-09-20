@@ -1,0 +1,50 @@
+
+class random_event {							//随机事件管理
+	uint16				quick_refresh_count;	//快刷次数
+	uint16				slow_refresh_count;		//慢刷次数
+
+	uint32				pos_1_event_id;			//位置1的事件id
+	uint32				pos_2_event_id;			//位置2的事件id
+	uint32				pos_3_event_id;			//位置3的事件id
+
+	long 				quick_auto_add_time;	//-上次快速刷新自增时间
+	long 				last_check_time;		//-上次检查时间
+	long 				next_check_time;		//下次检查时间
+
+	map<uint32, uint16>	daily_count;			//-日常数量
+	map<uint32, random_event_item>	event;		//事件表
+
+	random_event_stage	stage_info;				//关卡事件信息
+	random_event_mission	random_mission;		//随机任务
+}
+
+
+
+class random_event_item {						//随机事件详情
+	uint32				event_id;		 		//事件id
+	uint32				config_id;				//配置id
+	uint8				status;					//状态
+	uint16				random_event_type;		//类型
+
+	long 				start_time;				//-开始时间
+	long 				end_time;				//结束时间
+	long 				refresh_time;			//刷新时间
+
+	uint32				random_mission_config_id;	//随机任务id
+}
+
+
+
+
+class random_event_stage {						//随机事件详情-关卡
+	uint32				stage_id;		 		//关卡id
+	uint32				event_id;				//关卡事件id
+	uint16				killed;					//击杀小怪数量
+}
+
+
+
+class random_event_mission {					//随机事件-随机任务
+	uint32				event_id;				//关卡事件id
+	uint16				start_time;				//开始时间
+}

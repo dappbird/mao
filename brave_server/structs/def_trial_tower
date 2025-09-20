@@ -1,0 +1,35 @@
+
+
+class trial_tower {								//试练塔
+	uint32				stage_id;				//当前id
+	long				reach_time;				//-到达当前关卡的时间
+	uint16				killed;					//已击杀怪物数量
+	trial_tower_buff_refrsh	buff;				//buff
+	long				daily_reward_get_time;	//上次领取每日奖励的时间
+}
+
+
+class trial_tower_buff_refrsh {					//试练塔buff
+	uint16				free_refresh_use;		//免费使用次数
+	uint16				ad_refresh_use;			//广告使用次数
+	uint32				self_buff;				//己方的buff id
+	uint32				enemy_buff;				//敌方的buff id
+	long				refresh_time;			//上次刷新时间
+}
+
+
+
+
+//以下开始为快照------------------------------------------------------------------------------------
+
+
+
+class trial_tower_snapshot {					//试练塔
+	uint32				stage_id;				//当前id
+}
+
+
+class trial_tower_snapshot_client {				//试练塔-排行榜用
+	player_snapshot 	player; 				//玩家
+	uint16				stage_index;			//当前层数
+}

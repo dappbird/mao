@@ -1,0 +1,307 @@
+
+shuizhu.png
+size: 2027,191
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+spine_eff_point_Priest_ult_skin/di_0001
+  rotate: false
+  xy: 707, 9
+  size: 53, 64
+  orig: 53, 64
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/di_0003
+  rotate: false
+  xy: 762, 9
+  size: 53, 64
+  orig: 53, 64
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/di_0005
+  rotate: false
+  xy: 817, 9
+  size: 53, 64
+  orig: 53, 64
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/dimian_0001
+  rotate: true
+  xy: 1891, 110
+  size: 79, 26
+  orig: 79, 26
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/dimian_0003
+  rotate: true
+  xy: 1919, 110
+  size: 79, 26
+  orig: 79, 26
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/dimian_0005
+  rotate: false
+  xy: 1946, 82
+  size: 79, 26
+  orig: 79, 26
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/dimian_0007
+  rotate: false
+  xy: 1946, 54
+  size: 79, 26
+  orig: 79, 26
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/dimian_0009
+  rotate: false
+  xy: 1946, 26
+  size: 79, 26
+  orig: 79, 26
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/dimian_0011
+  rotate: true
+  xy: 1947, 110
+  size: 79, 26
+  orig: 79, 26
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/dimian_0013
+  rotate: true
+  xy: 1975, 110
+  size: 79, 26
+  orig: 79, 26
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/guang
+  rotate: true
+  xy: 872, 2
+  size: 71, 34
+  orig: 71, 34
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/paopao
+  rotate: false
+  xy: 1651, 90
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/shuizhu_0001
+  rotate: true
+  xy: 2, 148
+  size: 41, 409
+  orig: 41, 409
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/shuizhu_0002
+  rotate: true
+  xy: 2, 105
+  size: 41, 409
+  orig: 41, 409
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/shuizhu_0003
+  rotate: true
+  xy: 2, 62
+  size: 41, 409
+  orig: 41, 409
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_line_0001
+  rotate: true
+  xy: 2, 4
+  size: 56, 233
+  orig: 56, 233
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_line_0003
+  rotate: true
+  xy: 237, 4
+  size: 56, 233
+  orig: 56, 233
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_line_0005
+  rotate: true
+  xy: 413, 133
+  size: 56, 233
+  orig: 56, 233
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_line_0007
+  rotate: true
+  xy: 413, 75
+  size: 56, 233
+  orig: 56, 233
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_line_0009
+  rotate: true
+  xy: 472, 17
+  size: 56, 233
+  orig: 56, 233
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_line_0011
+  rotate: true
+  xy: 648, 133
+  size: 56, 233
+  orig: 56, 233
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_line_0013
+  rotate: true
+  xy: 648, 75
+  size: 56, 233
+  orig: 56, 233
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha1_0001
+  rotate: true
+  xy: 883, 84
+  size: 105, 94
+  orig: 105, 94
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha1_0003
+  rotate: true
+  xy: 979, 84
+  size: 105, 94
+  orig: 105, 94
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha1_0005
+  rotate: true
+  xy: 1075, 84
+  size: 105, 94
+  orig: 105, 94
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha1_0007
+  rotate: true
+  xy: 1171, 84
+  size: 105, 94
+  orig: 105, 94
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha1_0009
+  rotate: true
+  xy: 1267, 84
+  size: 105, 94
+  orig: 105, 94
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha1_0011
+  rotate: true
+  xy: 1363, 84
+  size: 105, 94
+  orig: 105, 94
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha1_0013
+  rotate: true
+  xy: 1459, 84
+  size: 105, 94
+  orig: 105, 94
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha1_0015
+  rotate: true
+  xy: 1555, 84
+  size: 105, 94
+  orig: 105, 94
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha2_0001
+  rotate: true
+  xy: 1651, 109
+  size: 80, 78
+  orig: 80, 78
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha2_0003
+  rotate: true
+  xy: 1706, 27
+  size: 80, 78
+  orig: 80, 78
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha2_0005
+  rotate: true
+  xy: 1731, 109
+  size: 80, 78
+  orig: 80, 78
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha2_0007
+  rotate: true
+  xy: 1786, 27
+  size: 80, 78
+  orig: 80, 78
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha2_0009
+  rotate: true
+  xy: 1811, 109
+  size: 80, 78
+  orig: 80, 78
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha2_0011
+  rotate: true
+  xy: 1866, 27
+  size: 80, 78
+  orig: 80, 78
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha3_0001
+  rotate: false
+  xy: 908, 6
+  size: 112, 76
+  orig: 112, 76
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha3_0003
+  rotate: false
+  xy: 1022, 6
+  size: 112, 76
+  orig: 112, 76
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha3_0005
+  rotate: false
+  xy: 1136, 6
+  size: 112, 76
+  orig: 112, 76
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha3_0007
+  rotate: false
+  xy: 1250, 6
+  size: 112, 76
+  orig: 112, 76
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha3_0009
+  rotate: false
+  xy: 1364, 6
+  size: 112, 76
+  orig: 112, 76
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha3_0011
+  rotate: false
+  xy: 1478, 6
+  size: 112, 76
+  orig: 112, 76
+  offset: 0, 0
+  index: -1
+spine_eff_point_Priest_ult_skin/ult_zha3_0013
+  rotate: false
+  xy: 1592, 6
+  size: 112, 76
+  orig: 112, 76
+  offset: 0, 0
+  index: -1

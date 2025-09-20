@@ -1,0 +1,55 @@
+
+pet_06.png
+size: 157,54
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chibang_l
+  rotate: true
+  xy: 102, 8
+  size: 15, 25
+  orig: 15, 25
+  offset: 0, 0
+  index: -1
+chibang_r
+  rotate: false
+  xy: 102, 25
+  size: 29, 27
+  orig: 29, 27
+  offset: 0, 0
+  index: -1
+jiao_l
+  rotate: false
+  xy: 145, 2
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+jiao_r
+  rotate: false
+  xy: 129, 2
+  size: 14, 15
+  orig: 14, 15
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 54, 2
+  size: 50, 46
+  orig: 50, 46
+  offset: 0, 0
+  index: -1
+yan
+  rotate: true
+  xy: 133, 19
+  size: 33, 18
+  orig: 33, 18
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 2
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

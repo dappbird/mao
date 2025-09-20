@@ -1,0 +1,97 @@
+
+monster_22.png
+size: 322,150
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Bomberman_Bomb
+  rotate: false
+  xy: 2, 11
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+bo
+  rotate: false
+  xy: 230, 67
+  size: 81, 81
+  orig: 81, 81
+  offset: 0, 0
+  index: -1
+l_chibang
+  rotate: false
+  xy: 70, 14
+  size: 31, 32
+  orig: 31, 32
+  offset: 0, 0
+  index: -1
+l_chibang_02
+  rotate: true
+  xy: 104, 49
+  size: 27, 36
+  orig: 27, 36
+  offset: 0, 0
+  index: -1
+l_jiao
+  rotate: true
+  xy: 293, 16
+  size: 23, 27
+  orig: 23, 27
+  offset: 0, 0
+  index: -1
+l_shou
+  rotate: false
+  xy: 39, 10
+  size: 29, 36
+  orig: 29, 36
+  offset: 0, 0
+  index: -1
+r_chibang
+  rotate: false
+  xy: 103, 14
+  size: 31, 32
+  orig: 31, 32
+  offset: 0, 0
+  index: -1
+r_chibang_02
+  rotate: true
+  xy: 142, 3
+  size: 73, 65
+  orig: 73, 65
+  offset: 0, 0
+  index: -1
+r_jiao
+  rotate: false
+  xy: 267, 13
+  size: 24, 26
+  orig: 24, 26
+  offset: 0, 0
+  index: -1
+r_shou
+  rotate: true
+  xy: 267, 41
+  size: 24, 38
+  orig: 24, 38
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 104, 78
+  size: 124, 70
+  orig: 124, 70
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 48
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+zui
+  rotate: true
+  xy: 209, 2
+  size: 63, 56
+  orig: 63, 56
+  offset: 0, 0
+  index: -1

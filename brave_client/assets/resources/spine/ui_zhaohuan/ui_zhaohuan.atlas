@@ -1,0 +1,48 @@
+
+ui_zhaohuan.png
+size: 399,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang
+  rotate: false
+  xy: 2, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+zh_baoxiang
+  rotate: false
+  xy: 232, 47
+  size: 83, 83
+  orig: 83, 83
+  offset: 0, 0
+  index: -1
+zh_baoxiangdi
+  rotate: false
+  xy: 317, 69
+  size: 80, 61
+  orig: 80, 61
+  offset: 0, 0
+  index: -1
+zh_baoxinagshang
+  rotate: false
+  xy: 317, 17
+  size: 77, 50
+  orig: 77, 50
+  offset: 0, 0
+  index: -1
+zh_di
+  rotate: false
+  xy: 132, 32
+  size: 98, 98
+  orig: 98, 98
+  offset: 0, 0
+  index: -1
+zh_qian
+  rotate: false
+  xy: 132, 7
+  size: 100, 23
+  orig: 100, 23
+  offset: 0, 0
+  index: -1

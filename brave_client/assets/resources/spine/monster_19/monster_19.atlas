@@ -1,0 +1,174 @@
+
+monster_19.png
+size: 601,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fu
+  rotate: true
+  xy: 290, 9
+  size: 28, 27
+  orig: 28, 27
+  offset: 0, 0
+  index: -1
+fx_guang
+  rotate: true
+  xy: 2, 5
+  size: 134, 122
+  orig: 134, 122
+  offset: 0, 0
+  index: -1
+fx_gun
+  rotate: true
+  xy: 352, 39
+  size: 100, 98
+  orig: 100, 98
+  offset: 0, 0
+  index: -1
+gun
+  rotate: true
+  xy: 126, 5
+  size: 134, 122
+  orig: 134, 122
+  offset: 0, 0
+  index: -1
+ke_01
+  rotate: true
+  xy: 452, 49
+  size: 90, 89
+  orig: 90, 89
+  offset: 0, 0
+  index: -1
+ke_02
+  rotate: false
+  xy: 543, 89
+  size: 56, 50
+  orig: 56, 50
+  offset: 0, 0
+  index: -1
+l_shou_01_01
+  rotate: false
+  xy: 337, 6
+  size: 15, 31
+  orig: 15, 31
+  offset: 0, 0
+  index: -1
+l_shou_01_02
+  rotate: false
+  xy: 420, 17
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+l_shou_01_03
+  rotate: false
+  xy: 543, 70
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+l_shou_02_01
+  rotate: false
+  xy: 437, 3
+  size: 15, 12
+  orig: 15, 12
+  offset: 0, 0
+  index: -1
+l_shou_02_02
+  rotate: false
+  xy: 371, 7
+  size: 15, 30
+  orig: 15, 30
+  offset: 0, 0
+  index: -1
+l_shou_03_01
+  rotate: true
+  xy: 560, 54
+  size: 14, 12
+  orig: 14, 12
+  offset: 0, 0
+  index: -1
+l_shou_03_02
+  rotate: false
+  xy: 404, 9
+  size: 14, 28
+  orig: 14, 28
+  offset: 0, 0
+  index: -1
+r_shou_01_01
+  rotate: false
+  xy: 319, 4
+  size: 16, 33
+  orig: 16, 33
+  offset: 0, 0
+  index: -1
+r_shou_01_02
+  rotate: false
+  xy: 440, 17
+  size: 17, 20
+  orig: 17, 20
+  offset: 0, 0
+  index: -1
+r_shou_01_03
+  rotate: false
+  xy: 543, 51
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+r_shou_02_01
+  rotate: false
+  xy: 388, 6
+  size: 14, 31
+  orig: 14, 31
+  offset: 0, 0
+  index: -1
+r_shou_02_02
+  rotate: false
+  xy: 454, 3
+  size: 15, 12
+  orig: 15, 12
+  offset: 0, 0
+  index: -1
+r_shou_03_01
+  rotate: false
+  xy: 354, 6
+  size: 15, 31
+  orig: 15, 31
+  offset: 0, 0
+  index: -1
+r_shou_03_02
+  rotate: false
+  xy: 420, 2
+  size: 15, 13
+  orig: 15, 13
+  offset: 0, 0
+  index: -1
+tou_01
+  rotate: false
+  xy: 471, 4
+  size: 49, 43
+  orig: 49, 43
+  offset: 0, 0
+  index: -1
+tou_02
+  rotate: false
+  xy: 522, 4
+  size: 49, 43
+  orig: 49, 43
+  offset: 0, 0
+  index: -1
+wei
+  rotate: false
+  xy: 250, 2
+  size: 38, 35
+  orig: 38, 35
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 250, 39
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1

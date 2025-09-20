@@ -1,0 +1,20 @@
+
+nvfashibingqiu.png
+size: 227,138
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/bingqiu (4)
+  rotate: false
+  xy: 150, 60
+  size: 75, 76
+  orig: 75, 76
+  offset: 0, 0
+  index: -1
+images/xuehua_02
+  rotate: true
+  xy: 2, 2
+  size: 134, 146
+  orig: 134, 146
+  offset: 0, 0
+  index: -1

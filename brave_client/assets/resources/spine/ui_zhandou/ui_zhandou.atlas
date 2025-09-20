@@ -1,0 +1,41 @@
+
+ui_zhandou.png
+size: 343,106
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zd_di
+  rotate: false
+  xy: 2, 3
+  size: 102, 101
+  orig: 102, 101
+  offset: 0, 0
+  index: -1
+zd_guang
+  rotate: false
+  xy: 194, 21
+  size: 83, 83
+  orig: 83, 83
+  offset: 0, 0
+  index: -1
+zd_guangdian
+  rotate: false
+  xy: 279, 42
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1
+zd_men
+  rotate: false
+  xy: 106, 13
+  size: 86, 91
+  orig: 86, 91
+  offset: 0, 0
+  index: -1
+zd_xuanwo
+  rotate: false
+  xy: 279, 2
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "17f0740b-8d87-458c-b839-3a54570f27e4",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 750,
+  "height": 69,
+  "platformSettings": {},
+  "subMetas": {
+    "paihang_biaoti_01": {
+      "ver": "1.0.4",
+      "uuid": "c4637c68-6d1c-46a4-b954-2bdc645c5ca0",
+      "rawTextureUuid": "17f0740b-8d87-458c-b839-3a54570f27e4",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 750,
+      "height": 69,
+      "rawWidth": 750,
+      "rawHeight": 69,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

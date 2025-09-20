@@ -1,0 +1,76 @@
+
+pet_22.png
+size: 189,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiao_l
+  rotate: false
+  xy: 72, 5
+  size: 27, 36
+  orig: 27, 36
+  offset: 0, 0
+  index: -1
+jiao_r
+  rotate: false
+  xy: 101, 5
+  size: 26, 36
+  orig: 26, 36
+  offset: 0, 0
+  index: -1
+ke
+  rotate: true
+  xy: 2, 46
+  size: 94, 61
+  orig: 94, 61
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 65, 60
+  size: 80, 70
+  orig: 80, 70
+  offset: 0, 0
+  index: -1
+shou_l
+  rotate: false
+  xy: 2, 2
+  size: 33, 42
+  orig: 33, 42
+  offset: 0, 0
+  index: -1
+shou_r
+  rotate: false
+  xy: 37, 2
+  size: 33, 42
+  orig: 33, 42
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 137, 43
+  size: 47, 45
+  orig: 47, 45
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 129, 6
+  size: 27, 35
+  orig: 27, 35
+  offset: 0, 0
+  index: -1
+yanjing
+  rotate: false
+  xy: 158, 25
+  size: 18, 16
+  orig: 18, 16
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 137, 90
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

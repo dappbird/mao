@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "b259327f-19eb-4d3a-97ef-84de24bc54d8",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 55,
+  "height": 56,
+  "platformSettings": {},
+  "subMetas": {
+    "renwu_libao_b": {
+      "ver": "1.0.4",
+      "uuid": "e9706812-e6d3-4ff7-9edf-4b9f72d39a8d",
+      "rawTextureUuid": "b259327f-19eb-4d3a-97ef-84de24bc54d8",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 55,
+      "height": 56,
+      "rawWidth": 55,
+      "rawHeight": 56,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

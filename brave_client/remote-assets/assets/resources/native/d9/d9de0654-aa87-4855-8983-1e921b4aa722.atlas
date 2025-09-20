@@ -1,0 +1,139 @@
+
+monster_18.png
+size: 350,515
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dubao_01
+  rotate: false
+  xy: 2, 385
+  size: 172, 128
+  orig: 172, 128
+  offset: 0, 0
+  index: -1
+dubao_02
+  rotate: false
+  xy: 176, 385
+  size: 172, 128
+  orig: 172, 128
+  offset: 0, 0
+  index: -1
+dubao_03
+  rotate: false
+  xy: 2, 255
+  size: 172, 128
+  orig: 172, 128
+  offset: 0, 0
+  index: -1
+dubao_04
+  rotate: false
+  xy: 176, 255
+  size: 172, 128
+  orig: 172, 128
+  offset: 0, 0
+  index: -1
+dubao_05
+  rotate: false
+  xy: 2, 125
+  size: 172, 128
+  orig: 172, 128
+  offset: 0, 0
+  index: -1
+dubao_06
+  rotate: false
+  xy: 176, 125
+  size: 172, 128
+  orig: 172, 128
+  offset: 0, 0
+  index: -1
+dunang
+  rotate: false
+  xy: 252, 57
+  size: 73, 66
+  orig: 73, 66
+  offset: 0, 0
+  index: -1
+l_jiao_01_01
+  rotate: false
+  xy: 165, 19
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+l_jiao_01_02
+  rotate: true
+  xy: 40, 5
+  size: 16, 34
+  orig: 16, 34
+  offset: 0, 0
+  index: -1
+l_jiao_02_01
+  rotate: false
+  xy: 186, 20
+  size: 19, 17
+  orig: 19, 17
+  offset: 0, 0
+  index: -1
+l_jiao_02_02
+  rotate: true
+  xy: 104, 21
+  size: 16, 34
+  orig: 16, 34
+  offset: 0, 0
+  index: -1
+r_jiao_01_01
+  rotate: true
+  xy: 327, 62
+  size: 22, 20
+  orig: 22, 20
+  offset: 0, 0
+  index: -1
+r_jiao_01_02
+  rotate: true
+  xy: 2, 2
+  size: 19, 36
+  orig: 19, 36
+  offset: 0, 0
+  index: -1
+r_jiao_02_01
+  rotate: false
+  xy: 140, 19
+  size: 23, 18
+  orig: 23, 18
+  offset: 0, 0
+  index: -1
+r_jiao_02_02
+  rotate: false
+  xy: 327, 86
+  size: 19, 37
+  orig: 19, 37
+  offset: 0, 0
+  index: -1
+shen
+  rotate: false
+  xy: 252, 9
+  size: 58, 46
+  orig: 58, 46
+  offset: 0, 0
+  index: -1
+tou_01
+  rotate: false
+  xy: 104, 39
+  size: 72, 84
+  orig: 72, 84
+  offset: 0, 0
+  index: -1
+tou_02
+  rotate: false
+  xy: 178, 39
+  size: 72, 84
+  orig: 72, 84
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 23
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1

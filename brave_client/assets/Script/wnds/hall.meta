@@ -1,0 +1,12 @@
+{
+  "ver": "1.1.2",
+  "uuid": "fccde7bb-ee60-4ff8-bb8d-04318271f119",
+  "isBundle": false,
+  "bundleName": "",
+  "priority": 1,
+  "compressionType": {},
+  "optimizeHotUpdate": {},
+  "inlineSpriteFrames": {},
+  "isRemoteBundle": {},
+  "subMetas": {}
+}

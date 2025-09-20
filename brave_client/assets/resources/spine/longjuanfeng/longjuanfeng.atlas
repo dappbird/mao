@@ -1,0 +1,48 @@
+
+longjuanfeng.png
+size: 1148,666
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/longjuanfeng0001
+  rotate: false
+  xy: 2, 2
+  size: 380, 330
+  orig: 380, 330
+  offset: 0, 0
+  index: -1
+images/longjuanfeng0002
+  rotate: false
+  xy: 384, 334
+  size: 380, 330
+  orig: 380, 330
+  offset: 0, 0
+  index: -1
+images/longjuanfeng0003
+  rotate: false
+  xy: 384, 2
+  size: 380, 330
+  orig: 380, 330
+  offset: 0, 0
+  index: -1
+images/longjuanfeng0004
+  rotate: false
+  xy: 766, 334
+  size: 380, 330
+  orig: 380, 330
+  offset: 0, 0
+  index: -1
+images/longjuanfeng0005
+  rotate: false
+  xy: 766, 2
+  size: 380, 330
+  orig: 380, 330
+  offset: 0, 0
+  index: -1
+images/longjuanfeng0006
+  rotate: false
+  xy: 2, 334
+  size: 380, 330
+  orig: 380, 330
+  offset: 0, 0
+  index: -1

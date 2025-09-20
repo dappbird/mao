@@ -1,0 +1,104 @@
+
+mabi.png
+size: 902,579
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/0
+  rotate: false
+  xy: 2, 27
+  size: 173, 144
+  orig: 173, 144
+  offset: 0, 0
+  index: -1
+images/1
+  rotate: false
+  xy: 2, 376
+  size: 175, 201
+  orig: 175, 201
+  offset: 0, 0
+  index: -1
+images/10
+  rotate: false
+  xy: 722, 398
+  size: 178, 179
+  orig: 178, 179
+  offset: 0, 0
+  index: -1
+images/11
+  rotate: false
+  xy: 530, 190
+  size: 187, 186
+  orig: 187, 186
+  offset: 0, 0
+  index: -1
+images/12
+  rotate: false
+  xy: 530, 2
+  size: 187, 186
+  orig: 187, 186
+  offset: 0, 0
+  index: -1
+images/2
+  rotate: false
+  xy: 356, 377
+  size: 172, 200
+  orig: 172, 200
+  offset: 0, 0
+  index: -1
+images/3
+  rotate: false
+  xy: 177, 174
+  size: 175, 200
+  orig: 175, 200
+  offset: 0, 0
+  index: -1
+images/4
+  rotate: false
+  xy: 722, 217
+  size: 175, 179
+  orig: 175, 179
+  offset: 0, 0
+  index: -1
+images/5
+  rotate: false
+  xy: 530, 378
+  size: 190, 199
+  orig: 190, 199
+  offset: 0, 0
+  index: -1
+images/6
+  rotate: false
+  xy: 2, 173
+  size: 173, 201
+  orig: 173, 201
+  offset: 0, 0
+  index: -1
+images/7
+  rotate: false
+  xy: 354, 175
+  size: 174, 200
+  orig: 174, 200
+  offset: 0, 0
+  index: -1
+images/8
+  rotate: false
+  xy: 179, 377
+  size: 175, 200
+  orig: 175, 200
+  offset: 0, 0
+  index: -1
+images/9
+  rotate: false
+  xy: 177, 51
+  size: 122, 121
+  orig: 122, 121
+  offset: 0, 0
+  index: -1
+images/guang
+  rotate: false
+  xy: 301, 76
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1

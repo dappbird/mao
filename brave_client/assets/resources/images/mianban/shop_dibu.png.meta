@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "75b52022-396a-44d5-ab61-548483b81a25",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 750,
+  "height": 119,
+  "platformSettings": {},
+  "subMetas": {
+    "shop_dibu": {
+      "ver": "1.0.4",
+      "uuid": "b7cd20cd-1fd0-493c-a9f6-e772a3575122",
+      "rawTextureUuid": "75b52022-396a-44d5-ab61-548483b81a25",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 750,
+      "height": 119,
+      "rawWidth": 750,
+      "rawHeight": 119,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

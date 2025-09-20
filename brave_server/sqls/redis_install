@@ -1,0 +1,120 @@
+
+1.先检查gcc的版本是否低于5，
+gcc -v
+
+如果是请先升级，可以使用以下命令：
+sudo yum install centos-release-scl
+sudo yum install devtoolset-7-gcc*
+scl enable devtoolset-7 bash
+
+
+wget http://download.redis.io/releases/redis-6.2.5.tar.gz
+
+
+第二步：解压压缩包
+tar -zxvf redis-6.2.5.tar.gz
+
+第三步：yum安装gcc依赖
+yum install gcc
+
+
+
+第四步：跳转到redis解压目录下
+cd redis-6.2.5/
+
+
+第五步：编译安装
+make MALLOC=libc　　
+
+将/usr/local/redis-6.2.5/src目录下的文件加到/usr/local/bin目录
+
+cd src && make install
+
+
+
+
+
+
+
+启动redis----------------------------------------
+
+先切换到redis src目录下
+cd src
+cd ../
+
+vim redis.conf
+将
+daemonize no
+ 
+修改为
+daemonize yes
+
+添加密码允许外部访问：
+ip:0.0.0.0:0
+requirepass 8600766
+
+
+设置redis开机自启动
+1、在/etc目录下新建redis目录
+cd /etc
+mkdir redis
+
+2.将redis.conf 文件复制一份到/etc/redis目录下，并命名为6379.conf
+cp /root/redis-6.2.5/redis.conf /etc/redi
+
+3、将redis的启动脚本复制一份放到/etc/init.d目录下
+cp /root/redis-6.2.5/utils/redis_init_script /etc/init.d/redisd
+
+
+4、设置redis开机自启动
+
+先切换到/etc/init.d目录下
+cd /etc/init.d
+
+然后执行自启命令
+chkconfig redisd on
+
+。。。
+看结果 如果是redisd不支持chkconfig
+
+解决方法：
+使用vim编辑redisd文件，在第一行加入如下两行注释，保存退出
+# chkconfig:   2345 90 10
+# description:  Redis is a persistent key-value database
+
+
+
+现在可以直接已服务的形式启动和关闭redis了
+
+
+
+启动：
+service redisd start　
+
+关闭：
+service redisd stop
+
+查找服务
+ps aux | grep redis
+
+//云服务器本地访问
+ redis-cli -h 127.0.0.1 -p 6379 -a 8600766
+
+
+
+
+
+
+sudo rdcli -h 42.192.84.224 -p 6379 -a 8600766
+
+>del key //①删除指定key
+
+>Flushdb //②删除当前数据库中的所有Key
+
+>flushall //③删除所有数据库中的key
+
+
+
+
+
+ssh root@42.192.84.224

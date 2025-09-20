@@ -1,0 +1,27 @@
+
+huodejiangli.png
+size: 230,66
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/daoguang
+  rotate: false
+  xy: 2, 32
+  size: 162, 32
+  orig: 162, 32
+  offset: 0, 0
+  index: -1
+images/daoguang_b
+  rotate: false
+  xy: 2, 9
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+images/xx
+  rotate: false
+  xy: 166, 2
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1

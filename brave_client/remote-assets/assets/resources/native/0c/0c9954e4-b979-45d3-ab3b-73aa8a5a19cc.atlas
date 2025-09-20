@@ -1,0 +1,48 @@
+
+xianjingzhaohuan.png
+size: 986,195
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/zhaohuan_0001
+  rotate: false
+  xy: 2, 2
+  size: 162, 191
+  orig: 162, 191
+  offset: 0, 0
+  index: -1
+images/zhaohuan_0002
+  rotate: false
+  xy: 166, 2
+  size: 162, 191
+  orig: 162, 191
+  offset: 0, 0
+  index: -1
+images/zhaohuan_0003
+  rotate: false
+  xy: 330, 2
+  size: 162, 191
+  orig: 162, 191
+  offset: 0, 0
+  index: -1
+images/zhaohuan_0004
+  rotate: false
+  xy: 494, 2
+  size: 162, 191
+  orig: 162, 191
+  offset: 0, 0
+  index: -1
+images/zhaohuan_0005
+  rotate: false
+  xy: 658, 2
+  size: 162, 191
+  orig: 162, 191
+  offset: 0, 0
+  index: -1
+images/zhaohuan_0006
+  rotate: false
+  xy: 822, 2
+  size: 162, 191
+  orig: 162, 191
+  offset: 0, 0
+  index: -1

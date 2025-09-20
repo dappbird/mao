@@ -1,0 +1,15 @@
+
+
+class chat_message {							//聊天玩家信息
+	uint8               channel;                //频道
+    uint8               sender_main;            //发送者类型
+    uint8               sender_sub;             //发送者类型2(预留)
+    long                send_time;              //发送时间
+    map<uint8, long>    param_num;              //数值参
+    map<uint8, string>  param_str;              //字符参
+}
+
+
+class chat_manager {                            //聊天管理器
+    map<uint8, long>    last_send_time;         //最后发送时间
+}

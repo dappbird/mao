@@ -1,0 +1,13 @@
+
+fanpaiguang.png
+size: 300,767
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+battle_jinengban_fx
+  rotate: false
+  xy: 2, 2
+  size: 296, 763
+  orig: 296, 763
+  offset: 0, 0
+  index: -1

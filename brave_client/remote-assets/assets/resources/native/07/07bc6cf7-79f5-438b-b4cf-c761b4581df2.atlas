@@ -1,0 +1,13 @@
+
+miaosha.png
+size: 256,16
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/miaosha
+  rotate: false
+  xy: 2, 2
+  size: 180, 11
+  orig: 180, 11
+  offset: 0, 0
+  index: -1

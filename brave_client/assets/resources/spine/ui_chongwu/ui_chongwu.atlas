@@ -1,0 +1,27 @@
+
+ui_chongwu.png
+size: 183,114
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cw_biyan
+  rotate: false
+  xy: 105, 2
+  size: 45, 27
+  orig: 45, 27
+  offset: 0, 0
+  index: -1
+cw_di
+  rotate: false
+  xy: 2, 12
+  size: 101, 100
+  orig: 101, 100
+  offset: 0, 0
+  index: -1
+cw_tou
+  rotate: false
+  xy: 105, 31
+  size: 76, 81
+  orig: 76, 81
+  offset: 0, 0
+  index: -1

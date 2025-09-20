@@ -1,0 +1,29 @@
+
+class shop_manager {							//商店
+	map<uint32, shop>	shop;					//各个商店
+	map<uint32, shop_sell>	sell;				//已销售数量
+}
+
+
+class shop_sell {								//销售数量
+	long				time;					//开始时间
+	map<uint32, long>	count;					//累计次数
+}
+
+
+class shop {
+	uint32				shop_id;				//商城id
+	map<uint32, shop_item>		item;			//商品
+	long				last_reset_refresh_time;//刷新次数重置时间
+	uint16				cost_refresh_use;		//已使用刷新次数- 消耗
+	uint16				free_refresh_use;		//已使用刷新次数- 免费
+	uint16				free_refresh_auto_add;	//免费刷新次数自增数
+	long				free_refresh_auto_add_start_time;	//刷新次数自增开始计算时间
+}
+
+
+class shop_item {								//商店物品
+	uint32				config_id;				//id
+	uint16				equip_level;			//装备等级
+	uint16				buy_times;				//购买次数
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "e4afdb1c-df84-456b-841c-841db818b428",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 193,
+  "height": 259,
+  "platformSettings": {},
+  "subMetas": {
+    "battle_skill_01": {
+      "ver": "1.0.4",
+      "uuid": "e226c20b-f8bb-426d-9392-1e68c253fe40",
+      "rawTextureUuid": "e4afdb1c-df84-456b-841c-841db818b428",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 193,
+      "height": 259,
+      "rawWidth": 193,
+      "rawHeight": 259,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

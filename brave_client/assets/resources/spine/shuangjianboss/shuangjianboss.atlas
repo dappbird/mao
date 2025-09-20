@@ -1,0 +1,27 @@
+
+shuangjianboss.png
+size: 225,89
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangqiu_01
+  rotate: false
+  xy: 89, 21
+  size: 70, 66
+  orig: 70, 66
+  offset: 0, 0
+  index: -1
+guangqiu_02
+  rotate: false
+  xy: 161, 25
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1
+guangqiu_03
+  rotate: false
+  xy: 2, 2
+  size: 85, 85
+  orig: 85, 85
+  offset: 0, 0
+  index: -1

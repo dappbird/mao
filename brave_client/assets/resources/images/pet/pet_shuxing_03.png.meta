@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "baf99f9f-355e-4374-8ea7-f648d831d062",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 68,
+  "height": 55,
+  "platformSettings": {},
+  "subMetas": {
+    "pet_shuxing_03": {
+      "ver": "1.0.4",
+      "uuid": "37193f5a-07f5-4382-91d9-a54693fe4556",
+      "rawTextureUuid": "baf99f9f-355e-4374-8ea7-f648d831d062",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 68,
+      "height": 55,
+      "rawWidth": 68,
+      "rawHeight": 55,
+      "borderTop": 15,
+      "borderBottom": 5,
+      "borderLeft": 15,
+      "borderRight": 10,
+      "subMetas": {}
+    }
+  }
+}

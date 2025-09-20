@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "9b0fd35b-00a1-481e-a0ea-1edcdeb6b097",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 50,
+  "height": 28,
+  "platformSettings": {},
+  "subMetas": {
+    "shop_shuzidi": {
+      "ver": "1.0.4",
+      "uuid": "91e5e1cd-5c3f-49ca-ae35-3725795c436a",
+      "rawTextureUuid": "9b0fd35b-00a1-481e-a0ea-1edcdeb6b097",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 50,
+      "height": 28,
+      "rawWidth": 50,
+      "rawHeight": 28,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 23,
+      "borderRight": 22,
+      "subMetas": {}
+    }
+  }
+}

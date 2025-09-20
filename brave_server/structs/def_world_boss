@@ -1,0 +1,58 @@
+
+class world_boss {								//世界boss
+	uint16				fight_times;			//今日挑战次数
+	long				max_score;				//今日历史最大伤害
+	long				time_stamp;				//当前记录的开始时间戳（本地时间每日0点）
+	long				historyScore;			//历史分数
+	map<long, world_boss_rank_reward> rank_reward;	//排名奖励<时间，奖励内容>
+	bool				rank_joined;			//历史上打世界boss参与排行过
+	uint32				max_rank_index;			//历史最高名次 0-没用参与过，>= 1名次
+}
+
+
+class world_boss_rank_reward {					//世界boss排名奖励
+	long				time;					//时间
+	uint32				rank_index;				//名次
+	long				rank_score;				//得分
+}
+
+
+
+
+//以下为快照------------------------------------------------------------------------------------
+
+
+class world_boss_snapshot {						//世界boss
+	bool				rank_joined;			//历史上打世界boss参与排行过
+	uint32				max_rank_index;			//历史最高名次 0-没用参与过，>= 1名次
+}
+
+
+
+class world_boss_snapshot_client {				//世界boss-排行榜用
+	player_snapshot 	player; 				//玩家
+	long				max_score;				//今日历史最大伤害
+}
+
+
+
+
+//以下为服务器------------------------------------------------------------------------------------
+
+
+
+
+class sys_world_boss {							//-系统.世界boss
+	uint32				rank_reward_id;			//-奖励id
+	long 				reward_give_time;		//-奖励发放时间
+	long 				clear_rank_time;		//-清排行榜时间
+	map<long, sys_world_boss_reward_info> history;	//-奖励历史
+}
+
+
+class sys_world_boss_reward_info {				//-系统.世界boss奖励信息
+	long 				time;					//-奖励时间
+	list<long>			rank;					//-排名，i=playerId,i+1=score
+	list<uint32>		undo_index;				//-未发放的序号
+}
+

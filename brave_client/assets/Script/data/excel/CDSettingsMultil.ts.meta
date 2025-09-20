@@ -1,0 +1,9 @@
+{
+  "ver": "1.0.8",
+  "uuid": "450f9ecc-4aaa-4c6e-8741-edff5b181919",
+  "isPlugin": false,
+  "loadPluginInWeb": true,
+  "loadPluginInNative": true,
+  "loadPluginInEditor": false,
+  "subMetas": {}
+}

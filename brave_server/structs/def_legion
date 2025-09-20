@@ -1,0 +1,15 @@
+
+
+
+class legion {								    //军团
+    uint32              legion_id;              //军团ID
+    string              legion_name;            //军团名
+}
+
+
+//以下开始为快照------------------------------------------------------------------------------------
+
+class legion_snapshot {						    //军团
+    uint32              legion_id;              //军团ID
+    string              legion_name;            //军团名
+}

@@ -1,0 +1,31 @@
+
+class mail_box {								//邮箱
+	map<long, mail>		mail;					//邮件
+}
+
+
+class mail {									//邮件
+	long				mail_id;				//邮件id
+	uint8				mail_type;				//邮件类型
+	bool				readed;					//已读
+	uint8				reward_status;			//0-无奖励，1-有 + 未领取，2-有 + 已领取
+	long				create_time;			//创建时间
+	long				valid_time;				//有效时间，0-无限制
+
+	uint8				mail_from_type;			//邮件来源类型 枚举
+	long				config_id;				//邮件配置id
+
+	drop_content		drop;					//已有掉落
+	string				param;					//邮件参数
+}
+
+
+
+class mail_creator {							//-邮件产生器
+	long				creator_id;				//产生器id
+	uint8				mail_from_type;			//邮件来源类型 枚举
+	long				config_id;				//邮件配置id
+	long				create_time;			//创建时间
+	long				valid_time;				//有效时间，0-无限制
+	string				drops;					//掉落
+}

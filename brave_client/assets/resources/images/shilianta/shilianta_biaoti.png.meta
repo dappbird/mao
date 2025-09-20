@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "a668d4e1-4953-4ed5-ac30-8170ccba814b",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 174,
+  "height": 62,
+  "platformSettings": {},
+  "subMetas": {
+    "shilianta_biaoti": {
+      "ver": "1.0.4",
+      "uuid": "71836a09-dce3-483e-924c-506ceea07b70",
+      "rawTextureUuid": "a668d4e1-4953-4ed5-ac30-8170ccba814b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 174,
+      "height": 62,
+      "rawWidth": 174,
+      "rawHeight": 62,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 82,
+      "borderRight": 79,
+      "subMetas": {}
+    }
+  }
+}

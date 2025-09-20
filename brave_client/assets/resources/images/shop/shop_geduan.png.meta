@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "b1b879ca-ed70-4b24-9c96-9d5eb7941503",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 47,
+  "height": 25,
+  "platformSettings": {},
+  "subMetas": {
+    "shop_geduan": {
+      "ver": "1.0.4",
+      "uuid": "246e049e-c90f-4a5f-82ed-919dc60fa3e0",
+      "rawTextureUuid": "b1b879ca-ed70-4b24-9c96-9d5eb7941503",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 47,
+      "height": 25,
+      "rawWidth": 47,
+      "rawHeight": 25,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

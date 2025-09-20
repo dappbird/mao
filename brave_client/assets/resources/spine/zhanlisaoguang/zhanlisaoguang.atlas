@@ -1,0 +1,20 @@
+
+zhanlisaoguang.png
+size: 366,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang
+  rotate: false
+  xy: 268, 170
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+zhen_b
+  rotate: false
+  xy: 2, 2
+  size: 264, 264
+  orig: 264, 264
+  offset: 0, 0
+  index: -1

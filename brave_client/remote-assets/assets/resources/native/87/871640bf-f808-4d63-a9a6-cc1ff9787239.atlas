@@ -1,0 +1,13 @@
+
+hudun.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/hudun
+  rotate: false
+  xy: 2, 2
+  size: 170, 167
+  orig: 170, 167
+  offset: 0, 0
+  index: -1

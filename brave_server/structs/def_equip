@@ -1,0 +1,29 @@
+
+
+class equip_manager {							//装备管理
+	map<uint8, uint32>	wear;					//穿戴装备id( k-部位, v-装备id)
+	map<uint32, equip> 	equip;					//已有装备
+	uint32				sorted_equip_id;		//排序好的装备id
+}
+
+
+
+class equip {									//装备信息
+	uint32				equip_id;				//装备id
+	uint32				config_id;				//配置id
+	uint8				quality;				//品质
+	uint16				level;					//等级
+	uint16				streng;					//强化
+
+	map<uint8, int32>	main_attribute;			//主属性
+	map<uint8, int32>	random_attribute;		//随机属性
+	map<uint8, int32>	base_attribute;			//基础属性
+}
+
+
+//以下开始为快照------------------------------------------------------------------------------------
+
+
+class equip_manager_snapshot {						//装备管理
+	map<uint32, equip> 	wear_equip;					//已穿装备，特殊不一样
+}

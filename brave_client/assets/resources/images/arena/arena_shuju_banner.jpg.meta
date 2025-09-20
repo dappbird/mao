@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "ea3e2ea3-a84c-4bf7-9bc3-63b8d7459845",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 750,
+  "height": 333,
+  "platformSettings": {},
+  "subMetas": {
+    "arena_shuju_banner": {
+      "ver": "1.0.4",
+      "uuid": "94a8f883-97f0-4b1e-a610-9a5037c2fd01",
+      "rawTextureUuid": "ea3e2ea3-a84c-4bf7-9bc3-63b8d7459845",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 750,
+      "height": 333,
+      "rawWidth": 750,
+      "rawHeight": 333,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

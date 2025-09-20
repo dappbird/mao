@@ -1,0 +1,76 @@
+
+zhenbo.png
+size: 1475,187
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bowen/bowen_01
+  rotate: false
+  xy: 1260, 2
+  size: 53, 53
+  orig: 53, 53
+  offset: 0, 0
+  index: -1
+bowen/bowen_02
+  rotate: false
+  xy: 1390, 102
+  size: 83, 83
+  orig: 83, 83
+  offset: 0, 0
+  index: -1
+bowen/bowen_03
+  rotate: false
+  xy: 1260, 57
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+bowen/bowen_04
+  rotate: false
+  xy: 2, 4
+  size: 181, 181
+  orig: 181, 181
+  offset: 0, 0
+  index: -1
+bowen/bowen_05
+  rotate: false
+  xy: 185, 7
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+bowen/bowen_06
+  rotate: false
+  xy: 365, 7
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+bowen/bowen_07
+  rotate: false
+  xy: 545, 7
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+bowen/bowen_08
+  rotate: false
+  xy: 725, 7
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+bowen/bowen_09
+  rotate: false
+  xy: 905, 7
+  size: 176, 178
+  orig: 176, 178
+  offset: 0, 0
+  index: -1
+bowen/bowen_10
+  rotate: false
+  xy: 1083, 10
+  size: 175, 175
+  orig: 175, 175
+  offset: 0, 0
+  index: -1

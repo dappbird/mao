@@ -1,0 +1,41 @@
+
+pet_13.png
+size: 114,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mo
+  rotate: false
+  xy: 2, 13
+  size: 58, 62
+  orig: 58, 62
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 2, 77
+  size: 59, 65
+  orig: 59, 65
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 63, 73
+  size: 69, 45
+  orig: 69, 45
+  offset: 0, 0
+  index: -1
+yan
+  rotate: false
+  xy: 62, 2
+  size: 19, 17
+  orig: 19, 17
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 62, 21
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

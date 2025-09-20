@@ -1,0 +1,13 @@
+
+jianqizhan2.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/jianqizhan2
+  rotate: false
+  xy: 2, 2
+  size: 157, 223
+  orig: 157, 223
+  offset: 0, 0
+  index: -1

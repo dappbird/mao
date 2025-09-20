@@ -1,0 +1,34 @@
+
+hujia.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/guang
+  rotate: false
+  xy: 2, 2
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+images/hujia
+  rotate: false
+  xy: 2, 27
+  size: 81, 94
+  orig: 81, 94
+  offset: 0, 0
+  index: -1
+images/hujia_bei
+  rotate: false
+  xy: 85, 27
+  size: 41, 94
+  orig: 41, 94
+  offset: 0, 0
+  index: -1
+images/hujia_ce
+  rotate: true
+  xy: 2, 23
+  size: 2, 94
+  orig: 2, 94
+  offset: 0, 0
+  index: -1

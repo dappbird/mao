@@ -1,0 +1,27 @@
+
+jiangliguang.png
+size: 201,296
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/guang
+  rotate: false
+  xy: 2, 2
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+images/guang_san
+  rotate: true
+  xy: 124, 43
+  size: 79, 75
+  orig: 79, 75
+  offset: 0, 0
+  index: -1
+images/huifu
+  rotate: false
+  xy: 2, 124
+  size: 170, 170
+  orig: 170, 170
+  offset: 0, 0
+  index: -1

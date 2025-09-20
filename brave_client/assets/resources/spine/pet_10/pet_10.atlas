@@ -1,0 +1,55 @@
+
+pet_10.png
+size: 155,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chibang_l
+  rotate: true
+  xy: 115, 9
+  size: 25, 35
+  orig: 25, 35
+  offset: 0, 0
+  index: -1
+chibang_r
+  rotate: true
+  xy: 115, 36
+  size: 40, 38
+  orig: 40, 38
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 2, 23
+  size: 59, 53
+  orig: 59, 53
+  offset: 0, 0
+  index: -1
+shou_l
+  rotate: true
+  xy: 2, 5
+  size: 16, 30
+  orig: 16, 30
+  offset: 0, 0
+  index: -1
+shou_r
+  rotate: true
+  xy: 63, 4
+  size: 20, 34
+  orig: 20, 34
+  offset: 0, 0
+  index: -1
+yan
+  rotate: true
+  xy: 99, 2
+  size: 22, 13
+  orig: 22, 13
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 63, 26
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

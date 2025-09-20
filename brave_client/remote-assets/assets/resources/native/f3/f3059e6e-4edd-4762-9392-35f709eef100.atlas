@@ -1,0 +1,97 @@
+
+pet_24.png
+size: 92,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiao_l_01
+  rotate: true
+  xy: 32, 19
+  size: 13, 12
+  orig: 13, 12
+  offset: 0, 0
+  index: -1
+jiao_l_02
+  rotate: false
+  xy: 2, 2
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+jiao_r_01
+  rotate: true
+  xy: 77, 35
+  size: 14, 12
+  orig: 14, 12
+  offset: 0, 0
+  index: -1
+jiao_r_02
+  rotate: false
+  xy: 52, 15
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 63, 112
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+shou_l_01
+  rotate: false
+  xy: 36, 3
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+shou_l_02
+  rotate: true
+  xy: 54, 33
+  size: 16, 21
+  orig: 16, 21
+  offset: 0, 0
+  index: -1
+shou_r_01
+  rotate: false
+  xy: 19, 2
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+shou_r_02
+  rotate: false
+  xy: 63, 88
+  size: 17, 22
+  orig: 17, 22
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 2, 86
+  size: 59, 54
+  orig: 59, 54
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: true
+  xy: 54, 51
+  size: 33, 32
+  orig: 33, 32
+  offset: 0, 0
+  index: -1
+yanjing
+  rotate: false
+  xy: 2, 19
+  size: 28, 13
+  orig: 28, 13
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 34
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

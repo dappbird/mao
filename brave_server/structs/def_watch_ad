@@ -1,0 +1,7 @@
+
+
+class watch_ad {								 //观看广告
+	long				watch_start_time;		//开始看的开始时间
+    long				last_watch_end_time;	//上次看的结束时间
+}
+

@@ -1,0 +1,9 @@
+
+
+
+class vip {
+	uint16				level;					//+等级
+	long				month;					//月卡购买时间
+	long 				big_month;				//大月卡购买时间
+	uint32				money;					//RMB 分
+}

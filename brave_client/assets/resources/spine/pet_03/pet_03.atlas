@@ -1,0 +1,55 @@
+
+pet_03.png
+size: 138,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiao_l
+  rotate: true
+  xy: 120, 21
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+jiao_r
+  rotate: true
+  xy: 120, 2
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 2, 12
+  size: 60, 64
+  orig: 60, 64
+  offset: 0, 0
+  index: -1
+shou_l
+  rotate: true
+  xy: 93, 4
+  size: 20, 25
+  orig: 20, 25
+  offset: 0, 0
+  index: -1
+shou_r
+  rotate: true
+  xy: 64, 4
+  size: 20, 27
+  orig: 20, 27
+  offset: 0, 0
+  index: -1
+yanjing
+  rotate: true
+  xy: 116, 40
+  size: 36, 14
+  orig: 36, 14
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 64, 26
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,76 @@
+
+pet_02.png
+size: 95,138
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chibang_l
+  rotate: false
+  xy: 54, 31
+  size: 23, 29
+  orig: 23, 29
+  offset: 0, 0
+  index: -1
+chibang_r
+  rotate: true
+  xy: 54, 62
+  size: 43, 36
+  orig: 43, 36
+  offset: 0, 0
+  index: -1
+jiao_l
+  rotate: false
+  xy: 45, 2
+  size: 15, 12
+  orig: 15, 12
+  offset: 0, 0
+  index: -1
+jiao_r
+  rotate: false
+  xy: 45, 16
+  size: 16, 13
+  orig: 16, 13
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 2, 83
+  size: 49, 53
+  orig: 49, 53
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 53, 107
+  size: 40, 29
+  orig: 40, 29
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 2, 3
+  size: 41, 26
+  orig: 41, 26
+  offset: 0, 0
+  index: -1
+yanjing
+  rotate: true
+  xy: 79, 39
+  size: 21, 14
+  orig: 21, 14
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 31
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+zui
+  rotate: true
+  xy: 79, 19
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1

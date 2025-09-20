@@ -1,0 +1,83 @@
+
+jinqiubao.png
+size: 1217,492
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/bao_01
+  rotate: false
+  xy: 2, 247
+  size: 241, 243
+  orig: 241, 243
+  offset: 0, 0
+  index: -1
+images/bao_02
+  rotate: false
+  xy: 2, 2
+  size: 241, 243
+  orig: 241, 243
+  offset: 0, 0
+  index: -1
+images/bao_03
+  rotate: false
+  xy: 245, 247
+  size: 241, 243
+  orig: 241, 243
+  offset: 0, 0
+  index: -1
+images/bao_04
+  rotate: false
+  xy: 245, 2
+  size: 241, 243
+  orig: 241, 243
+  offset: 0, 0
+  index: -1
+images/bao_05
+  rotate: false
+  xy: 488, 247
+  size: 241, 243
+  orig: 241, 243
+  offset: 0, 0
+  index: -1
+images/bao_06
+  rotate: false
+  xy: 488, 2
+  size: 241, 243
+  orig: 241, 243
+  offset: 0, 0
+  index: -1
+images/bao_07
+  rotate: false
+  xy: 731, 247
+  size: 241, 243
+  orig: 241, 243
+  offset: 0, 0
+  index: -1
+images/bao_08
+  rotate: false
+  xy: 731, 2
+  size: 241, 243
+  orig: 241, 243
+  offset: 0, 0
+  index: -1
+images/bao_09
+  rotate: false
+  xy: 974, 247
+  size: 241, 243
+  orig: 241, 243
+  offset: 0, 0
+  index: -1
+images/guang
+  rotate: false
+  xy: 974, 149
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+images/wudi
+  rotate: false
+  xy: 974, 64
+  size: 83, 83
+  orig: 83, 83
+  offset: 0, 0
+  index: -1

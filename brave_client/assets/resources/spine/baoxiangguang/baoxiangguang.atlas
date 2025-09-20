@@ -1,0 +1,20 @@
+
+baoxiangguang.png
+size: 196,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/guang
+  rotate: false
+  xy: 2, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+images/xx
+  rotate: false
+  xy: 132, 68
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1

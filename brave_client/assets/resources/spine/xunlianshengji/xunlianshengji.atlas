@@ -1,0 +1,125 @@
+
+xunlianshengji.png
+size: 1317,216
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/guang
+  rotate: false
+  xy: 2, 118
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+images/guangzhao
+  rotate: false
+  xy: 100, 112
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+images/xishou0001
+  rotate: true
+  xy: 204, 109
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0002
+  rotate: true
+  xy: 363, 109
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0003
+  rotate: true
+  xy: 522, 109
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0004
+  rotate: true
+  xy: 681, 109
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0005
+  rotate: true
+  xy: 840, 109
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0006
+  rotate: true
+  xy: 999, 109
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0007
+  rotate: true
+  xy: 1158, 109
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0008
+  rotate: true
+  xy: 2, 5
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0009
+  rotate: true
+  xy: 161, 2
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0010
+  rotate: true
+  xy: 320, 2
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0011
+  rotate: true
+  xy: 479, 2
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0012
+  rotate: true
+  xy: 638, 2
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0013
+  rotate: true
+  xy: 797, 2
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0014
+  rotate: true
+  xy: 956, 2
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1
+images/xishou0015
+  rotate: true
+  xy: 1115, 2
+  size: 105, 157
+  orig: 105, 157
+  offset: 0, 0
+  index: -1

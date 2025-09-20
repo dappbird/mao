@@ -1,0 +1,153 @@
+
+monster_42.png
+size: 2016,649
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dg_01
+  rotate: true
+  xy: 1153, 84
+  size: 563, 525
+  orig: 563, 525
+  offset: 0, 0
+  index: -1
+dg_02
+  rotate: false
+  xy: 2, 13
+  size: 660, 634
+  orig: 660, 634
+  offset: 0, 0
+  index: -1
+dg_03
+  rotate: true
+  xy: 664, 11
+  size: 636, 487
+  orig: 636, 487
+  offset: 0, 0
+  index: -1
+dg_04
+  rotate: false
+  xy: 1680, 166
+  size: 229, 481
+  orig: 229, 481
+  offset: 0, 0
+  index: -1
+jiao_l_01
+  rotate: true
+  xy: 1346, 41
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+jiao_l_02
+  rotate: true
+  xy: 1330, 39
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+jiao_r_01
+  rotate: true
+  xy: 1347, 5
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+jiao_r_02
+  rotate: false
+  xy: 1330, 23
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+qun
+  rotate: true
+  xy: 1225, 7
+  size: 41, 24
+  orig: 41, 24
+  offset: 0, 0
+  index: -1
+shan
+  rotate: true
+  xy: 1911, 262
+  size: 385, 103
+  orig: 385, 103
+  offset: 0, 0
+  index: -1
+shenti_01
+  rotate: true
+  xy: 1195, 6
+  size: 42, 28
+  orig: 42, 28
+  offset: 0, 0
+  index: -1
+shenti_02
+  rotate: true
+  xy: 1153, 3
+  size: 45, 40
+  orig: 45, 40
+  offset: 0, 0
+  index: -1
+shou_l_01
+  rotate: true
+  xy: 1281, 57
+  size: 25, 34
+  orig: 25, 34
+  offset: 0, 0
+  index: -1
+shou_l_02
+  rotate: false
+  xy: 1305, 22
+  size: 23, 33
+  orig: 23, 33
+  offset: 0, 0
+  index: -1
+shou_r_01
+  rotate: false
+  xy: 1251, 11
+  size: 25, 37
+  orig: 25, 37
+  offset: 0, 0
+  index: -1
+shou_r_02
+  rotate: false
+  xy: 1278, 13
+  size: 25, 35
+  orig: 25, 35
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 1680, 68
+  size: 88, 96
+  orig: 88, 96
+  offset: 0, 0
+  index: -1
+wuqi
+  rotate: false
+  xy: 1153, 50
+  size: 126, 32
+  orig: 126, 32
+  offset: 0, 0
+  index: -1
+xianglian
+  rotate: true
+  xy: 1317, 59
+  size: 23, 29
+  orig: 23, 29
+  offset: 0, 0
+  index: -1
+xiashen
+  rotate: false
+  xy: 1305, 2
+  size: 40, 18
+  orig: 40, 18
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 1911, 160
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1

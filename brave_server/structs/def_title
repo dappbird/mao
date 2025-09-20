@@ -1,0 +1,14 @@
+
+
+class player_title {							//称号
+    uint16              current_use;            //当前使用的称号
+    map<uint16, long>   get_time;               //已取得的称号<id, time>
+}
+
+
+
+//以下开始为快照------------------------------------------------------------------------------------
+
+class player_title_snapshot {				    //称号
+    uint16              current_use;            //当前使用的称号
+}

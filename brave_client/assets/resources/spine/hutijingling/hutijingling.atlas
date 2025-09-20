@@ -1,0 +1,62 @@
+
+hutijingling.png
+size: 910,326
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/01
+  rotate: true
+  xy: 2, 164
+  size: 160, 225
+  orig: 160, 225
+  offset: 0, 0
+  index: -1
+images/02
+  rotate: true
+  xy: 229, 164
+  size: 160, 225
+  orig: 160, 225
+  offset: 0, 0
+  index: -1
+images/03
+  rotate: true
+  xy: 456, 164
+  size: 160, 225
+  orig: 160, 225
+  offset: 0, 0
+  index: -1
+images/04
+  rotate: true
+  xy: 683, 164
+  size: 160, 225
+  orig: 160, 225
+  offset: 0, 0
+  index: -1
+images/05
+  rotate: true
+  xy: 2, 2
+  size: 160, 225
+  orig: 160, 225
+  offset: 0, 0
+  index: -1
+images/06
+  rotate: true
+  xy: 229, 2
+  size: 160, 225
+  orig: 160, 225
+  offset: 0, 0
+  index: -1
+images/07
+  rotate: true
+  xy: 456, 2
+  size: 160, 225
+  orig: 160, 225
+  offset: 0, 0
+  index: -1
+images/08
+  rotate: true
+  xy: 683, 2
+  size: 160, 225
+  orig: 160, 225
+  offset: 0, 0
+  index: -1

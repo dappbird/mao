@@ -1,0 +1,59 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "title": "服务器配置",
+    "description": "服务器配置",
+    "additionalProperties": true,
+    "definitions": {
+        "server": {
+            "type": "object",
+            "description": "单个服务器配置",
+            "properties": {
+                "id": {
+                    "description": "服务器的 id",
+                    "type": "string"
+                },
+                "host": {
+                    "description": "服务器绑定的地址，其它服务器 rpc 调用时连接\n如果不需要被 rpc 调用可以不用配置",
+                    "type": "string"
+                },
+                "port": {
+                    "description": "服务器绑定的端口，其它服务器 rpc 调用时需要用到\n如果不需要被 rpc 调用可以不用配置",
+                    "type": "number"
+                },
+                "frontend": {
+                    "description": "标识服务器是否是前端服务器",
+                    "type": "boolean"
+                },
+                "clientPort": {
+                    "description": "服务器侦听客户端请求所用的端口",
+                    "type": "number",
+                    "dependencies": {
+                        "frontend": true
+                    }
+                },
+                "args": {
+                    "description": "单个服务器的启动参数，比如:\n--inspect=9229\n--inspect --inspect-port=0.0.0.0:9229\n--inspect --inspect-port=9229 --inspect-brk",
+                    "type": "string"
+                }
+            }
+        }
+    },
+    "properties": {
+        "development": {
+            "description": "开发环境配置",
+            "type": "object",
+            "additionalProperties": {
+                "description": "单个服务器的配置",
+                "type": "array",
+                "items": {
+                    "$ref": "#definitions/server"
+                }
+            }
+        },
+        "production": {
+            "description": "正式环境配置"
+        }
+    }
+}

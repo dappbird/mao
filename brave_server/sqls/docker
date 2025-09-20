@@ -1,0 +1,193 @@
+//docker
+
+docker search 镜像名称 //搜索镜像
+docker pull 镜像名称:版本号 //拉取对应版本的镜像
+docker pull 镜像名称 //默认拉取最新的镜像
+docker images //查看本地已下载的镜像
+docker ps //查看正在运行的容器
+docker ps -a //查看所有的容器（包括run、stop、exited状态的）
+docker container ls //查看正在运行的容器
+docker rm 容器ID //只能删除没有在运行的容器
+docker rm -f 容器ID //可以删除正在运行的容器
+docker run -p 本地主机端口号:容器服务端口号 --name 容器名字 [-e 配置信息修改] -d 镜像名字
+docker start 容器ID //启动容器
+docker stop 容器ID //终止容器
+docker rmi 镜像名称orID //删除镜像
+
+#出现warn时
+ssh-keygen -R 42.192.84.224
+
+sudo yum update
+
+#卸载旧版本
+sudo yum remove docker \
+                  docker-client \
+                  docker-client-latest \
+                  docker-common \
+                  docker-latest \
+                  docker-latest-logrotate \
+                  docker-logrotate \
+                  docker-selinux \
+                  docker-engine-selinux \
+                  docker-engine
+
+sudo yum install -y yum-utils
+
+
+#添加 yum 软件源
+sudo yum-config-manager \
+    --add-repo \
+    https://mirrors.aliyun.com/docker-ce/linux/centos/docker-ce.repo
+
+sudo sed -i 's/download.docker.com/mirrors.aliyun.com\/docker-ce/g' /etc/yum.repos.d/docker-ce.repo
+
+#更新 yum 软件源缓存，并安装 docker-ce
+sudo yum install docker-ce docker-ce-cli containerd.io
+
+sudo systemctl enable docker
+
+sudo systemctl start docker
+
+docker -v
+
+
+
+
+
+
+
+
+
+
+//docker 安装 sql
+docker pull mysql:5.7                               docker image rm mysql:5.7 //删除景象
+
+#--------------------------------------------------------
+
+sudo docker run \
+    -p 3306:3306 \
+    -e MYSQL_ROOT_PASSWORD=brave_V587. \
+    -v /root/mysql/data:/var/lib/mysql:rw \
+    -v /root/mysql/log:/var/log/mysql:rw \
+    -v /root/mysql/config/my.cnf:/etc/mysql/my.cnf:rw \
+    -v /etc/localtime:/etc/localtime:ro \
+    --name mysql5 \
+    --restart=always \
+    -d mysql:5.7
+
+#安装sql客户端
+sudo yum -y install wget
+
+sudo wget http://dev.mysql.com/get/mysql57-community-release-el7-7.noarch.rpm
+
+sudo yum localinstall -y mysql57-community-release-el7-7.noarch.rpm
+
+sudo rpm --import https://repo.mysql.com/RPM-GPG-KEY-mysql-2022
+
+sudo wget -q -O - https://repo.mysql.com/RPM-GPG-KEY-mysql-2022|yum install
+
+sudo yum install mysql-community-client
+
+#链接数据库
+mysql -uroot -pbrave_V587. -P3306 -h120.26.68.58 
+
+create database brave;
+
+use brave;
+
+#之后可以直接类似这样
+mysql -uroot -pMysql_brave.v587 -P3306 -h42.192.84.224 -Dbrave  
+
+
+
+
+
+
+#mysql/config/my.cnf 是数据库的配置文件
+[mysqld]
+pid-file        = /var/run/mysqld/mysqld.pid
+socket          = /var/run/mysqld/mysqld.sock
+datadir         = /var/lib/mysql
+secure-file-priv= NULL
+# Disabling symbolic-links is recommended to prevent assorted security risks
+symbolic-links=0
+
+# Custom config should go here
+!includedir /etc/mysql/conf.d/
+
+default_authentication_plugin= mysql_native_password
+
+mysql -uroot -pMysql_brave.v587 -P3306 -Dbrave
+
+#创建容器时没有添加参数  --restart=always ，导致的后果是：当 Docker 重启时，容器未能自动启动。
+docker container update --restart=always 容器名字
+
+
+
+
+
+
+
+
+
+
+
+#---------------------
+
+
+sudo docker pull redis:latest
+
+#-v /root/redis/redis.conf:/etc/redis/redis.conf 
+
+docker run -itd --name myredis -p 6379:6379 \
+ -v /root/redis/data:/data \
+ --restart=always \
+ -d redis \
+ --requirepass 8600766 \
+ --maxmemory 3g \
+ --maxmemory-policy allkeys-lru
+ 
+
+sudo rdcli -h 42.192.84.224 -p 3679 -a 8600766                      #   sudo rdcli -h 120.26.68.58 -p 6379 -a 8600766
+
+
+
+
+
+
+ssh root@42.192.84.224
+
+Fhh18065923851.
+
+//
+sudo rdcli -h 42.192.84.224 -p 3679 -a 8600766
+
+>del key //①删除指定key
+
+>Flushdb //②删除当前数据库中的所有Key
+
+>flushall //③删除所有数据库中的key
+
+
+
+
+/////////
+1.解决readlink的问题
+brew install coreutils
+greadlink -f file.txt
+
+2.解决需要一直输入密码的问题(本地机器运行)
+ssh-keygen -t rsa
+ssh-copy-id -i ~/.ssh/id_rsa.pub root@42.192.84.224
+
+
+#进入docker进程
+docker ps 看容器
+然后 docker exec -it  镜像 id   /bin/sh
+
+
+
+
+
+
+

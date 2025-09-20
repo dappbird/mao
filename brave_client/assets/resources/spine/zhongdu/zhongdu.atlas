@@ -1,0 +1,62 @@
+
+zhongdu.png
+size: 142,88
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/zhongdu0001
+  rotate: false
+  xy: 2, 45
+  size: 33, 41
+  orig: 33, 41
+  offset: 0, 0
+  index: -1
+images/zhongdu0002
+  rotate: false
+  xy: 2, 2
+  size: 33, 41
+  orig: 33, 41
+  offset: 0, 0
+  index: -1
+images/zhongdu0003
+  rotate: false
+  xy: 37, 45
+  size: 33, 41
+  orig: 33, 41
+  offset: 0, 0
+  index: -1
+images/zhongdu0004
+  rotate: false
+  xy: 37, 2
+  size: 33, 41
+  orig: 33, 41
+  offset: 0, 0
+  index: -1
+images/zhongdu0005
+  rotate: false
+  xy: 72, 45
+  size: 33, 41
+  orig: 33, 41
+  offset: 0, 0
+  index: -1
+images/zhongdu0006
+  rotate: false
+  xy: 72, 2
+  size: 33, 41
+  orig: 33, 41
+  offset: 0, 0
+  index: -1
+images/zhongdu0007
+  rotate: false
+  xy: 107, 45
+  size: 33, 41
+  orig: 33, 41
+  offset: 0, 0
+  index: -1
+images/zhongdu0008
+  rotate: false
+  xy: 107, 2
+  size: 33, 41
+  orig: 33, 41
+  offset: 0, 0
+  index: -1

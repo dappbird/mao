@@ -1,0 +1,23 @@
+{
+    "json.schemas": [
+        {
+            "fileMatch": [
+                "servers.json"
+            ],
+            "url": "./.vscode/servers.schema.json"
+        }
+    ],
+    "files.associations": {
+        "def_battle": "cpp",
+        "def_arena": "cpp",
+        "def_random_event": "cpp",
+        "defines": "cpp",
+        "def_world_boss": "cpp",
+        "def_legion": "cpp",
+        "def_title": "cpp",
+        "def_equip": "cpp",
+        "def_pet": "cpp",
+        "def_mini": "cpp",
+        "def_watch_ad": "cpp"
+    }
+}

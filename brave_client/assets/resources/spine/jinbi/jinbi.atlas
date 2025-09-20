@@ -1,0 +1,83 @@
+
+jinbi.png
+size: 368,322
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/jinbi_01
+  rotate: false
+  xy: 2, 162
+  size: 120, 78
+  orig: 120, 78
+  offset: 0, 0
+  index: -1
+images/jinbi_02
+  rotate: false
+  xy: 124, 242
+  size: 120, 78
+  orig: 120, 78
+  offset: 0, 0
+  index: -1
+images/jinbi_03
+  rotate: false
+  xy: 2, 82
+  size: 120, 78
+  orig: 120, 78
+  offset: 0, 0
+  index: -1
+images/jinbi_04
+  rotate: false
+  xy: 124, 162
+  size: 120, 78
+  orig: 120, 78
+  offset: 0, 0
+  index: -1
+images/jinbi_05
+  rotate: false
+  xy: 246, 242
+  size: 120, 78
+  orig: 120, 78
+  offset: 0, 0
+  index: -1
+images/jinbi_06
+  rotate: false
+  xy: 2, 2
+  size: 120, 78
+  orig: 120, 78
+  offset: 0, 0
+  index: -1
+images/jinbi_07
+  rotate: false
+  xy: 124, 82
+  size: 120, 78
+  orig: 120, 78
+  offset: 0, 0
+  index: -1
+images/jinbi_08
+  rotate: false
+  xy: 246, 162
+  size: 120, 78
+  orig: 120, 78
+  offset: 0, 0
+  index: -1
+images/jinbi_09
+  rotate: false
+  xy: 124, 2
+  size: 120, 78
+  orig: 120, 78
+  offset: 0, 0
+  index: -1
+images/jinbi_10
+  rotate: false
+  xy: 246, 82
+  size: 120, 78
+  orig: 120, 78
+  offset: 0, 0
+  index: -1
+images/jinbi_11
+  rotate: false
+  xy: 2, 242
+  size: 120, 78
+  orig: 120, 78
+  offset: 0, 0
+  index: -1

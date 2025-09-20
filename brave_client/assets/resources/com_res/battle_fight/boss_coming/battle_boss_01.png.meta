@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "84e56654-fb05-4406-ad86-c81d883610c1",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 750,
+  "height": 258,
+  "platformSettings": {},
+  "subMetas": {
+    "battle_boss_01": {
+      "ver": "1.0.4",
+      "uuid": "f4d4b784-6de3-443f-bded-488d6d8667ea",
+      "rawTextureUuid": "84e56654-fb05-4406-ad86-c81d883610c1",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 750,
+      "height": 258,
+      "rawWidth": 750,
+      "rawHeight": 258,
+      "borderTop": 128,
+      "borderBottom": 128,
+      "borderLeft": 374,
+      "borderRight": 374,
+      "subMetas": {}
+    }
+  }
+}

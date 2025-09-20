@@ -1,0 +1,48 @@
+
+xuanfeng.png
+size: 1658,251
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/feng0001
+  rotate: false
+  xy: 278, 2
+  size: 274, 247
+  orig: 274, 247
+  offset: 0, 0
+  index: -1
+images/feng0002
+  rotate: false
+  xy: 554, 2
+  size: 274, 247
+  orig: 274, 247
+  offset: 0, 0
+  index: -1
+images/feng0003
+  rotate: false
+  xy: 830, 2
+  size: 274, 247
+  orig: 274, 247
+  offset: 0, 0
+  index: -1
+images/feng0004
+  rotate: false
+  xy: 1106, 2
+  size: 274, 247
+  orig: 274, 247
+  offset: 0, 0
+  index: -1
+images/feng0005
+  rotate: false
+  xy: 1382, 2
+  size: 274, 247
+  orig: 274, 247
+  offset: 0, 0
+  index: -1
+images/feng0006
+  rotate: false
+  xy: 2, 2
+  size: 274, 247
+  orig: 274, 247
+  offset: 0, 0
+  index: -1

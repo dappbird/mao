@@ -1,0 +1,48 @@
+
+shayuzhaozi.png
+size: 494,292
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/0
+  rotate: false
+  xy: 123, 33
+  size: 79, 42
+  orig: 79, 42
+  offset: 0, 0
+  index: -1
+images/1
+  rotate: false
+  xy: 2, 2
+  size: 119, 73
+  orig: 119, 73
+  offset: 0, 0
+  index: -1
+images/2
+  rotate: false
+  xy: 217, 55
+  size: 129, 104
+  orig: 129, 104
+  offset: 0, 0
+  index: -1
+images/3
+  rotate: false
+  xy: 217, 161
+  size: 138, 129
+  orig: 138, 129
+  offset: 0, 0
+  index: -1
+images/4
+  rotate: false
+  xy: 357, 158
+  size: 135, 132
+  orig: 135, 132
+  offset: 0, 0
+  index: -1
+images/zhao
+  rotate: false
+  xy: 2, 77
+  size: 213, 213
+  orig: 213, 213
+  offset: 0, 0
+  index: -1

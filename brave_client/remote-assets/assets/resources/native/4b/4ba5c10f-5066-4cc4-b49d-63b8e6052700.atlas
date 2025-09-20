@@ -1,0 +1,27 @@
+
+pet_04.png
+size: 168,56
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shenti
+  rotate: true
+  xy: 2, 2
+  size: 52, 95
+  orig: 52, 95
+  offset: 0, 0
+  index: -1
+yan
+  rotate: false
+  xy: 151, 29
+  size: 15, 25
+  orig: 15, 25
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 99, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

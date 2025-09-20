@@ -1,0 +1,55 @@
+
+dihuo.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/dihuo_01
+  rotate: false
+  xy: 844, 14
+  size: 67, 80
+  orig: 67, 80
+  offset: 0, 0
+  index: -1
+images/dihuo_02
+  rotate: true
+  xy: 684, 13
+  size: 81, 158
+  orig: 81, 158
+  offset: 0, 0
+  index: -1
+images/dihuo_04
+  rotate: true
+  xy: 185, 6
+  size: 88, 175
+  orig: 88, 175
+  offset: 0, 0
+  index: -1
+images/dihuo_06
+  rotate: true
+  xy: 2, 2
+  size: 92, 181
+  orig: 92, 181
+  offset: 0, 0
+  index: -1
+images/dihuo_08
+  rotate: true
+  xy: 362, 7
+  size: 87, 163
+  orig: 87, 163
+  offset: 0, 0
+  index: -1
+images/dihuo_10
+  rotate: true
+  xy: 527, 9
+  size: 85, 155
+  orig: 85, 155
+  offset: 0, 0
+  index: -1
+images/quan
+  rotate: false
+  xy: 913, 34
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1

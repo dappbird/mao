@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "f4e04603-af0d-442a-9b0f-db9b5d254868",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 24,
+  "height": 16,
+  "platformSettings": {},
+  "subMetas": {
+    "shilianta_geduan": {
+      "ver": "1.0.4",
+      "uuid": "bef4af23-752d-47c1-a714-5769fb725128",
+      "rawTextureUuid": "f4e04603-af0d-442a-9b0f-db9b5d254868",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 24,
+      "height": 16,
+      "rawWidth": 24,
+      "rawHeight": 16,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 5,
+      "borderRight": 3,
+      "subMetas": {}
+    }
+  }
+}

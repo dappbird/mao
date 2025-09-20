@@ -1,0 +1,55 @@
+
+zhandoushengli.png
+size: 1369,191
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+caidai
+  rotate: false
+  xy: 2, 10
+  size: 680, 179
+  orig: 680, 179
+  offset: 0, 0
+  index: -1
+huangguan
+  rotate: true
+  xy: 684, 2
+  size: 187, 132
+  orig: 187, 132
+  offset: 0, 0
+  index: -1
+win
+  rotate: false
+  xy: 818, 118
+  size: 263, 71
+  orig: 263, 71
+  offset: 0, 0
+  index: -1
+yezi_left
+  rotate: true
+  xy: 1194, 100
+  size: 89, 173
+  orig: 89, 173
+  offset: 0, 0
+  index: -1
+yezi_right
+  rotate: true
+  xy: 1194, 9
+  size: 89, 173
+  orig: 89, 173
+  offset: 0, 0
+  index: -1
+喇叭右
+  rotate: true
+  xy: 1083, 20
+  size: 169, 109
+  orig: 169, 109
+  offset: 0, 0
+  index: -1
+喇叭左
+  rotate: false
+  xy: 818, 7
+  size: 169, 109
+  orig: 169, 109
+  offset: 0, 0
+  index: -1

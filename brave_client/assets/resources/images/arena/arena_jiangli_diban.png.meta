@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "e54d36dd-3180-4849-a80e-518765ea82ee",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 100,
+  "height": 201,
+  "platformSettings": {},
+  "subMetas": {
+    "arena_jiangli_diban": {
+      "ver": "1.0.4",
+      "uuid": "a0984a61-ec9b-4f87-8f3e-dfcc53b0bc71",
+      "rawTextureUuid": "e54d36dd-3180-4849-a80e-518765ea82ee",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 100,
+      "height": 201,
+      "rawWidth": 100,
+      "rawHeight": 201,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 44,
+      "borderRight": 42,
+      "subMetas": {}
+    }
+  }
+}

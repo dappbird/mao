@@ -1,0 +1,41 @@
+
+siwanghuixue.png
+size: 406,174
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/guang
+  rotate: false
+  xy: 308, 76
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+images/huifu
+  rotate: false
+  xy: 2, 2
+  size: 170, 170
+  orig: 170, 170
+  offset: 0, 0
+  index: -1
+images/jia
+  rotate: false
+  xy: 174, 15
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+images/xin
+  rotate: false
+  xy: 308, 10
+  size: 69, 64
+  orig: 69, 64
+  offset: 0, 0
+  index: -1
+images/zhen_b
+  rotate: false
+  xy: 174, 40
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1

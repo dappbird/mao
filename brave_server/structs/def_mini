@@ -1,0 +1,90 @@
+
+
+class game_stage {								 //关卡信息
+    uint32				hang_up_stage_id;		 //挂机关卡
+
+	long				hang_up_reward_last_get_time;	//上次挂机奖励领取时间
+	long				hang_up_reward_update_time;		//挂机奖励更新时间
+	uint32				hang_up_config_id;		 //挂机掉落id
+	map<uint8, uint16>	hang_up_drop_count;		 //挂机掉落次数
+	drop_content		hang_up_reward;			 //挂机奖励内容
+
+    uint32				battle_stage_id;		 //主线关卡
+	uint32				battle_stage_max_id;	 //到达的最高关卡
+    uint16				killed;			 		 //击杀的小怪数量
+}
+
+
+
+class lottery {									//抽卡信息
+	map<uint32, uint8>		base_index;			//-索引
+	map<uint32, uint32>		random_seed;		//-随机种子
+	map<uint32, uint16>		drop_count;			//-抽卡累计次数
+	map<uint32, uint16>		lottery_time;		//-抽奖时间
+	map<uint32, uint16>		lottery_times_daily;	//已抽奖次数
+}
+
+
+
+class train {									//训练
+	uint16				resonate;				//共鸣等级
+	map<uint8, uint16>	level;					//训练等级
+}
+
+
+
+class welfare {									//福利
+	welfare_sign_in		sign_in;				//签到
+}
+
+
+class welfare_sign_in {							//福利签到
+	uint16				sign_day;				//已签到天数
+	long				last_sign_time;			//上次签到时间
+}
+
+
+
+class talent {									//天赋
+	uint16				reset_times;			//每日重置次数
+	long				last_clear_reset_time;	//上次重置次数清零时间
+	uint16				use_point_count;		//已使用的天赋点
+	map<uint32, uint16>	talent_level;			//天赋等级
+}
+
+
+class drop_content {							//掉落内容
+	map<uint32, int32>	item;					//道具
+	map<uint32, Equip>	equip;					//装备
+	map<uint32, Pet>	pet;					//宠物
+}
+
+
+
+class hand_book {								//图鉴
+	map<uint32, uint8>	status;					//图鉴状态
+}
+
+
+class activity {								//活动
+	map<uint32, long>	condition_trigger;		//已触发的条件活动 <activityID, triggerTime>（E_ActivityTimeType.SpecifyConditions）
+	map<uint32, long>	status_update_time;		//状态变更时间
+	map<uint32, uint8>	open;					//开启
+}
+
+
+
+class drop_full_info {							//掉落全信息
+	map<uint32, uint32>		item;				//可叠加道具
+	map<uint32, equip> 	equip;					//装备
+	map<uint32, pet> 	pet;					//宠物
+}
+
+
+//以下开始为快照------------------------------------------------------------------------------------
+
+
+class train_snapshot {							//训练
+	uint16				resonate;				//共鸣等级
+	map<uint8, uint16>	level;					//训练等级
+}

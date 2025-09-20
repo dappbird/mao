@@ -1,0 +1,104 @@
+
+class arena {									//竞技场
+	bool				join;					//参与竞技
+	long				join_rank_start_time;	//参与的竞技场开启时间
+	long				arena_score;			//积分
+	uint16				challenge_active;		//本赛季主动挑战次数
+	uint16				challenge_native;		//本赛季被动挑战次数
+
+	long				daily_first_time;		//今日第一次处理时间
+	uint16				daily_challenge;		//今日挑战次数
+	uint16				daily_reel_buy;			//今日卷轴已购买数
+
+	map<uint32, int8>	pet;					//宠物站位<id, 位置>
+	map<long, arena_battle_history> history;	//挑战记录<赛季时间, 记录>
+	long				last_refresh_time;		//上一次手动刷新时间
+	map<long, arena_rank_player>	enemy;		//可挑战的玩家<player_id, >
+	map<long, arena_rank_reward> rank_reward;	//排名奖励<赛季时间，奖励内容>
+
+	int32				rank_index;				//排名
+
+}
+
+
+
+class arena_battle_history {					//竞技场战斗历史记录
+	long				start_time;				//开始时间
+	map<long, long> 	battle;					//战斗记录<战斗时间, 战斗id>
+}
+
+
+
+class arena_client_history {					//竞技场历史记录
+	list<long>			not_found;				//找不到的记录id
+	list<long>			not_access;				//无权限的记录id
+	map<long, arena_record>	record;				//记录<战斗id,>
+}
+
+
+
+class arena_record {							//竞技场历史记录
+	long				battle_id;				//战斗id
+	long				time;					//挑战时间
+	uint8				enemy_type;				//战斗类型（玩家，关卡，机器人等）
+	uint8				win_camp;				//胜利方
+	arena_record_player left_player;			//左边玩家
+	arena_record_player right_player;			//右边玩家
+}
+
+
+
+class arena_record_player {						//竞技场历史玩家信息
+	arena_rank_player 	player;					//基础信息
+	int32				arena_score_update;		//积分变化量
+	int16				rank_index_update;		//排名变化量
+}
+
+
+
+class arena_rank_player {						//竞技场玩家信息
+	uint8				player_type;			//角色类型
+	uint32				monster_config_id;		//怪物配置id, player_type不为人的时候才有意义
+	player_snapshot 	snapshot;				//基础信息
+	long				arena_score;			//积分
+	long				fight_score;			//战力
+	uint16				rank_index;				//排名:< 0 - 表示没有参与排名（机器人或者怪物）
+}
+
+
+
+class arena_rank_reward {						//竞技场排名奖励
+	long				time;					//时间
+	uint16				rank_index;				//名次
+	long				rank_score;				//得分
+}
+
+
+
+//以下为快照------------------------------------------------------------------------------------
+
+
+class arena_snapshot {							//竞技场
+	bool				join;					//参与竞技
+	int32				rank_index;				//排名
+}
+
+
+
+
+//以下为服务器------------------------------------------------------------------------------------
+
+class sys_arena {								//-系统.竞技场
+	uint32				rank_reward_id;			//-奖励id
+	long 				reward_give_time;		//-奖励发放时间
+	long 				clear_rank_time;		//-清排行榜时间
+	long				last_rank_start_time;	//-上一赛季开始时间，0-没有
+	map<long, sys_arena_reward_info> history;	//-奖励历史<结算时间, >
+}
+
+
+class sys_arena_reward_info {					//-系统.竞技场奖励信息
+	long 				time;					//-奖励结算时间
+	list<long>			rank;					//-排名，i=playerId,i+1=score
+	list<uint32>		undo_index;				//-未发放的序号
+}

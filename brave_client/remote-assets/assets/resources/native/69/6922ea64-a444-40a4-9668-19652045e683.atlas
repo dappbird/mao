@@ -1,0 +1,41 @@
+
+zhandoushibai.png
+size: 254,1062
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+caidai
+  rotate: true
+  xy: 2, 380
+  size: 680, 245
+  orig: 680, 245
+  offset: 0, 0
+  index: -1
+fail
+  rotate: true
+  xy: 2, 2
+  size: 242, 75
+  orig: 242, 75
+  offset: 0, 0
+  index: -1
+yezi_03
+  rotate: true
+  xy: 79, 155
+  size: 89, 173
+  orig: 89, 173
+  offset: 0, 0
+  index: -1
+yezi_04
+  rotate: true
+  xy: 79, 64
+  size: 89, 173
+  orig: 89, 173
+  offset: 0, 0
+  index: -1
+皇冠
+  rotate: false
+  xy: 2, 246
+  size: 187, 132
+  orig: 187, 132
+  offset: 0, 0
+  index: -1

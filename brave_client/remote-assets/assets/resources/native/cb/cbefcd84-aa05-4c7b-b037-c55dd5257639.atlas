@@ -1,0 +1,55 @@
+
+monster_27.png
+size: 189,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack
+  rotate: false
+  xy: 104, 58
+  size: 58, 52
+  orig: 58, 52
+  offset: 0, 0
+  index: -1
+attack_l
+  rotate: false
+  xy: 104, 2
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+attack_r
+  rotate: false
+  xy: 164, 80
+  size: 11, 19
+  orig: 11, 19
+  offset: 0, 0
+  index: -1
+l_yan
+  rotate: true
+  xy: 122, 7
+  size: 11, 19
+  orig: 11, 19
+  offset: 0, 0
+  index: -1
+r_yan
+  rotate: true
+  xy: 164, 101
+  size: 9, 23
+  orig: 9, 23
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 104, 20
+  size: 68, 36
+  orig: 68, 36
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 10
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,83 @@
+
+pet_15.png
+size: 198,62
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiao_l_01
+  rotate: true
+  xy: 163, 5
+  size: 18, 13
+  orig: 18, 13
+  offset: 0, 0
+  index: -1
+jiao_l_02
+  rotate: true
+  xy: 105, 2
+  size: 16, 13
+  orig: 16, 13
+  offset: 0, 0
+  index: -1
+jiao_r_01
+  rotate: false
+  xy: 176, 26
+  size: 20, 14
+  orig: 20, 14
+  offset: 0, 0
+  index: -1
+jiao_r_02
+  rotate: false
+  xy: 120, 4
+  size: 17, 14
+  orig: 17, 14
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 139, 25
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+shou_l
+  rotate: false
+  xy: 178, 5
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+shou_r
+  rotate: false
+  xy: 176, 42
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 54, 12
+  size: 49, 48
+  orig: 49, 48
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 105, 20
+  size: 32, 40
+  orig: 32, 40
+  offset: 0, 0
+  index: -1
+yan
+  rotate: false
+  xy: 139, 9
+  size: 22, 14
+  orig: 22, 14
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 10
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

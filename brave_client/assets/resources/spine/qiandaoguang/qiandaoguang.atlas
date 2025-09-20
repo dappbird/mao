@@ -1,0 +1,55 @@
+
+qiandaoguang.png
+size: 874,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/wupinguang_01
+  rotate: false
+  xy: 2, 2
+  size: 136, 136
+  orig: 136, 136
+  offset: 0, 0
+  index: -1
+images/wupinguang_02
+  rotate: false
+  xy: 140, 2
+  size: 136, 136
+  orig: 136, 136
+  offset: 0, 0
+  index: -1
+images/wupinguang_03
+  rotate: false
+  xy: 278, 2
+  size: 136, 136
+  orig: 136, 136
+  offset: 0, 0
+  index: -1
+images/wupinguang_04
+  rotate: false
+  xy: 416, 2
+  size: 136, 136
+  orig: 136, 136
+  offset: 0, 0
+  index: -1
+images/wupinguang_05
+  rotate: false
+  xy: 554, 2
+  size: 136, 136
+  orig: 136, 136
+  offset: 0, 0
+  index: -1
+images/wupinguang_06
+  rotate: false
+  xy: 692, 2
+  size: 136, 136
+  orig: 136, 136
+  offset: 0, 0
+  index: -1
+images/xx
+  rotate: false
+  xy: 830, 96
+  size: 42, 42
+  orig: 42, 42
+  offset: 0, 0
+  index: -1

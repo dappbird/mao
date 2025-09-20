@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "6f97c86b-4950-4116-83b0-23f40d76a315",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 515,
+  "height": 276,
+  "platformSettings": {},
+  "subMetas": {
+    "battle_tongguan": {
+      "ver": "1.0.4",
+      "uuid": "7007635d-b318-4ebd-9d92-7e0071d1034d",
+      "rawTextureUuid": "6f97c86b-4950-4116-83b0-23f40d76a315",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 515,
+      "height": 276,
+      "rawWidth": 515,
+      "rawHeight": 276,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

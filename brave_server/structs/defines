@@ -1,0 +1,150 @@
+//警告！！！！list只能是基础数据类型，复杂类型不会执行对比
+
+class user {									//用户信息
+	string				account;				//用户名
+	string				channel;				//渠道
+	string				password;				//密码
+	uint32 				user_id; 				//用户id
+}
+
+
+
+class role_list {								//角色列表
+	uint32 				user_id; 				//用户id
+	list<role>			role;					//角色
+}
+
+
+
+class role {									//角色信息
+	uint32 				player_id; 				//玩家id
+	long				server_id;				//服务器id
+	string				nickname;				//昵称
+}
+
+
+
+class player {									//玩家信息
+	uint32 				player_id; 				//玩家id
+	uint32 				user_id; 				//用户id
+
+	player_info			player_info;			//玩家信息
+
+    player_server		server;					//服务器信息
+    vip					vip;					//vip信息
+
+    game_stage			battle_stage;			//战斗场景信息
+    equip_manager		equip_manager;			//装备
+    random_event 		random_event;			//随机事件
+    lottery				lottery;				//抽卡
+    train				train;					//训练
+	pet_manager			pet_manager;			//宠物
+	trial_tower			trial_tower;			//试练塔
+	mail_box			mail_box;				//邮箱
+	world_boss			world_boss;				//世界boss
+	mission				mission;				//任务
+	welfare				welfare;				//福利
+	talent				talent;					//天赋
+	shop_manager		shop_manager;			//商店
+	hand_book			hand_book;				//图鉴
+
+	map<uint8, uint32>	inc_id;					//自增id
+	map<int32, uint32>	item_num;				//道具数量
+	map<uint32, uint8>	drop_group_index;		//-掉落分组索引
+
+	map<uint32, uint16>	pray_level;				//祝福等级
+	activity			activity;				//活动
+	arena				arena;					//竞技场
+	legion				legion;					//军团
+	player_title		title;					//称号
+	chat_manager		chat_manager;			//聊天
+	watch_ad			watch_ad;				//-观看广告
+
+	client_storage		client_storage;			//客户端自定义存储
+
+}
+
+
+
+class player_info {								//玩家信息
+	long 				create_time;  			//创建时间	
+	long				last_login_time;		//上次登陆时间
+	long				last_logout_time;		//上次下线时间
+	long				login_time;				//登陆时间
+	long 				logout_time;			//-下线时间
+	bool				online;					//-在线
+
+	string				nickname;				//昵称
+   	uint8				profession;				//职业
+    uint32				level;		 			//等级
+	uint8				head_icon;				//头像索引
+	long				last_set_name_time;		//上次修改头像时间
+
+	uint16				set_name_count;			//改名次数
+	long				fight_score;			//战力
+}
+
+
+
+class player_server {							//角色需要的服务器相关信息
+	long 				create_time;  			//服务器创建时间
+	long				server_id;				//服务器id
+	string				server_name;			//服务器名
+	long				create_server_id;		//-创建时的服务器id
+}
+
+
+class client_storage {							//客户端自定义存储
+	map<string, string>	info;					//数据
+}
+
+
+//以下开始为快照------------------------------------------------------------------------------------
+
+class player_snapshot {							//角色快照
+	uint32					player_id;			//角色id
+	map<uint16, long>		attribute;			//属性<E_GameBaseAttr, 数值>
+	map<uint32, uint16>		skill;				//技能<configId, level>
+	player_info_snapshot	player_info;		//信息
+	player_server_snapshot	server;				//服务器信息
+	equip_manager_snapshot	equip_manager;		//装备
+	train_snapshot			train;				//训练
+	pet_manager_snapshot	pet_manager;		//出战宠物
+	trial_tower_snapshot	trial_tower;		//试练塔
+	world_boss_snapshot		world_boss;			//世界boss
+	arena_snapshot			arena;				//竞技场
+	legion_snapshot			legion;				//军团
+	player_title_snapshot	title;				//称号
+}
+
+
+
+class player_info_snapshot {					//角色信息快照
+	string				nickname;				//昵称
+   	uint8				profession;				//职业
+    uint32				level;		 			//等级
+	uint8				head_icon;				//头像索引
+	long				fight_score;			//战力
+}
+
+
+
+class player_server_snapshot {					//服务器信息
+	long 				create_time;  			//创建时间
+	uint16				server_id;				//服务器id				
+	string				server_name;			//服务器名
+}
+
+
+
+//以下为服务器------------------------------------------------------------------------------------
+
+
+class system_player {							//-系统玩家
+	uint32				update_count;			//-更新计数
+	sys_world_boss 		world_boss;				//-世界boss
+	sys_arena			arena;					//-竞技场
+	long				server_create_time;		//-开服时间
+	uint16 				server_id;				//-服务器id
+	string				server_name;			//-服务器名
+}

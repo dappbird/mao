@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "aa53a181-7d12-4e38-9dac-6222664cb2ec",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 8,
+  "height": 35,
+  "platformSettings": {},
+  "subMetas": {
+    "shop_yishou": {
+      "ver": "1.0.4",
+      "uuid": "7ff9565d-457e-499f-b0bc-a3f7ef3da6ba",
+      "rawTextureUuid": "aa53a181-7d12-4e38-9dac-6222664cb2ec",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 8,
+      "height": 35,
+      "rawWidth": 8,
+      "rawHeight": 35,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

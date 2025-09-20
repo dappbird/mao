@@ -1,0 +1,69 @@
+
+siwangtexiao.png
+size: 1381,179
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/guang
+  rotate: false
+  xy: 1261, 59
+  size: 118, 118
+  orig: 118, 118
+  offset: 0, 0
+  index: -1
+images/yan_01
+  rotate: false
+  xy: 1125, 2
+  size: 84, 63
+  orig: 84, 63
+  offset: 0, 0
+  index: -1
+images/yan_02
+  rotate: false
+  xy: 1125, 67
+  size: 134, 110
+  orig: 134, 110
+  offset: 0, 0
+  index: -1
+images/yan_03
+  rotate: false
+  xy: 575, 17
+  size: 181, 160
+  orig: 181, 160
+  offset: 0, 0
+  index: -1
+images/yan_04
+  rotate: false
+  xy: 2, 6
+  size: 191, 171
+  orig: 191, 171
+  offset: 0, 0
+  index: -1
+images/yan_05
+  rotate: false
+  xy: 195, 11
+  size: 193, 166
+  orig: 193, 166
+  offset: 0, 0
+  index: -1
+images/yan_06
+  rotate: false
+  xy: 390, 10
+  size: 183, 167
+  orig: 183, 167
+  offset: 0, 0
+  index: -1
+images/yan_07
+  rotate: false
+  xy: 758, 28
+  size: 183, 149
+  orig: 183, 149
+  offset: 0, 0
+  index: -1
+images/yan_08
+  rotate: false
+  xy: 943, 37
+  size: 180, 140
+  orig: 180, 140
+  offset: 0, 0
+  index: -1

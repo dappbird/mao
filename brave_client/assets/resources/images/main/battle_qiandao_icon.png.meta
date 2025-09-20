@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "9442b100-c8f2-464b-a62f-8b7f966cb60b",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 80,
+  "height": 90,
+  "platformSettings": {},
+  "subMetas": {
+    "battle_qiandao_icon": {
+      "ver": "1.0.4",
+      "uuid": "4ec95a9d-b153-4059-ba5b-2082e9984d2e",
+      "rawTextureUuid": "9442b100-c8f2-464b-a62f-8b7f966cb60b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -1,
+      "trimX": 0,
+      "trimY": 10,
+      "width": 80,
+      "height": 72,
+      "rawWidth": 80,
+      "rawHeight": 90,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

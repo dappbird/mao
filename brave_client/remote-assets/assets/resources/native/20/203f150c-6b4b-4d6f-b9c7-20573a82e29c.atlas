@@ -1,0 +1,146 @@
+
+huoyanbaozha.png
+size: 363,1043
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+06
+  rotate: false
+  xy: 212, 917
+  size: 149, 124
+  orig: 149, 124
+  offset: 0, 0
+  index: -1
+07
+  rotate: false
+  xy: 2, 329
+  size: 192, 132
+  orig: 192, 132
+  offset: 0, 0
+  index: -1
+08
+  rotate: false
+  xy: 2, 463
+  size: 198, 141
+  orig: 198, 141
+  offset: 0, 0
+  index: -1
+09
+  rotate: false
+  xy: 2, 606
+  size: 205, 143
+  orig: 205, 143
+  offset: 0, 0
+  index: -1
+10
+  rotate: false
+  xy: 2, 897
+  size: 208, 144
+  orig: 208, 144
+  offset: 0, 0
+  index: -1
+11
+  rotate: false
+  xy: 2, 751
+  size: 207, 144
+  orig: 207, 144
+  offset: 0, 0
+  index: -1
+guangqiu_03
+  rotate: false
+  xy: 2, 214
+  size: 113, 113
+  orig: 113, 113
+  offset: 0, 0
+  index: -1
+hurt_huo_01
+  rotate: false
+  xy: 2, 108
+  size: 116, 104
+  orig: 116, 104
+  offset: 0, 0
+  index: -1
+hurt_huo_02
+  rotate: false
+  xy: 2, 2
+  size: 116, 104
+  orig: 116, 104
+  offset: 0, 0
+  index: -1
+hurt_huo_03
+  rotate: false
+  xy: 117, 223
+  size: 116, 104
+  orig: 116, 104
+  offset: 0, 0
+  index: -1
+hurt_huo_04
+  rotate: false
+  xy: 120, 117
+  size: 116, 104
+  orig: 116, 104
+  offset: 0, 0
+  index: -1
+hurt_huo_05
+  rotate: false
+  xy: 120, 11
+  size: 116, 104
+  orig: 116, 104
+  offset: 0, 0
+  index: -1
+hurt_huo_06
+  rotate: false
+  xy: 212, 811
+  size: 116, 104
+  orig: 116, 104
+  offset: 0, 0
+  index: -1
+hurt_huo_07
+  rotate: false
+  xy: 211, 705
+  size: 116, 104
+  orig: 116, 104
+  offset: 0, 0
+  index: -1
+hurt_huo_08
+  rotate: false
+  xy: 209, 599
+  size: 116, 104
+  orig: 116, 104
+  offset: 0, 0
+  index: -1
+hurt_huo_09
+  rotate: false
+  xy: 202, 493
+  size: 116, 104
+  orig: 116, 104
+  offset: 0, 0
+  index: -1
+hurt_huo_10
+  rotate: false
+  xy: 202, 387
+  size: 116, 104
+  orig: 116, 104
+  offset: 0, 0
+  index: -1
+hurt_huo_11
+  rotate: false
+  xy: 235, 281
+  size: 116, 104
+  orig: 116, 104
+  offset: 0, 0
+  index: -1
+hurt_huo_12
+  rotate: false
+  xy: 238, 175
+  size: 116, 104
+  orig: 116, 104
+  offset: 0, 0
+  index: -1
+hurt_huo_13
+  rotate: false
+  xy: 238, 69
+  size: 116, 104
+  orig: 116, 104
+  offset: 0, 0
+  index: -1

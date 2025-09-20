@@ -1,0 +1,146 @@
+
+monster_04.png
+size: 284,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiao_l_01
+  rotate: false
+  xy: 220, 2
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+jiao_l_02
+  rotate: true
+  xy: 251, 24
+  size: 32, 30
+  orig: 32, 30
+  offset: 0, 0
+  index: -1
+jiao_r_01
+  rotate: true
+  xy: 253, 58
+  size: 19, 25
+  orig: 19, 25
+  offset: 0, 0
+  index: -1
+jiao_r_02
+  rotate: false
+  xy: 253, 79
+  size: 27, 32
+  orig: 27, 32
+  offset: 0, 0
+  index: -1
+shenti_01
+  rotate: false
+  xy: 56, 47
+  size: 72, 93
+  orig: 72, 93
+  offset: 0, 0
+  index: -1
+shenti_02
+  rotate: true
+  xy: 217, 72
+  size: 68, 34
+  orig: 68, 34
+  offset: 0, 0
+  index: -1
+shou_l_01
+  rotate: false
+  xy: 228, 49
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+shou_l_02
+  rotate: true
+  xy: 186, 4
+  size: 48, 32
+  orig: 48, 32
+  offset: 0, 0
+  index: -1
+shou_l_03
+  rotate: false
+  xy: 116, 9
+  size: 16, 36
+  orig: 16, 36
+  offset: 0, 0
+  index: -1
+shou_r_01
+  rotate: true
+  xy: 253, 113
+  size: 27, 29
+  orig: 27, 29
+  offset: 0, 0
+  index: -1
+shou_r_02
+  rotate: false
+  xy: 84, 7
+  size: 30, 38
+  orig: 30, 38
+  offset: 0, 0
+  index: -1
+shou_r_03
+  rotate: false
+  xy: 56, 3
+  size: 26, 42
+  orig: 26, 42
+  offset: 0, 0
+  index: -1
+shouzhi_l_01
+  rotate: false
+  xy: 217, 55
+  size: 9, 15
+  orig: 9, 15
+  offset: 0, 0
+  index: -1
+shouzhi_l_02
+  rotate: true
+  xy: 271, 9
+  size: 13, 10
+  orig: 13, 10
+  offset: 0, 0
+  index: -1
+shouzhi_l_03
+  rotate: true
+  xy: 220, 34
+  size: 13, 10
+  orig: 13, 10
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 130, 54
+  size: 85, 86
+  orig: 85, 86
+  offset: 0, 0
+  index: -1
+wuqi
+  rotate: false
+  xy: 2, 9
+  size: 52, 131
+  orig: 52, 131
+  offset: 0, 0
+  index: -1
+yan
+  rotate: true
+  xy: 246, 3
+  size: 19, 12
+  orig: 19, 12
+  offset: 0, 0
+  index: -1
+yan_b
+  rotate: true
+  xy: 260, 5
+  size: 17, 9
+  orig: 17, 9
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 134, 2
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

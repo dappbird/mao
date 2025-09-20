@@ -1,0 +1,69 @@
+
+pet_09.png
+size: 110,137
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+erduo_l
+  rotate: false
+  xy: 2, 2
+  size: 27, 29
+  orig: 27, 29
+  offset: 0, 0
+  index: -1
+erduo_r
+  rotate: false
+  xy: 80, 103
+  size: 28, 32
+  orig: 28, 32
+  offset: 0, 0
+  index: -1
+jiao_l
+  rotate: false
+  xy: 95, 22
+  size: 11, 15
+  orig: 11, 15
+  offset: 0, 0
+  index: -1
+jiao_r
+  rotate: false
+  xy: 95, 6
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 2, 33
+  size: 39, 63
+  orig: 39, 63
+  offset: 0, 0
+  index: -1
+yan
+  rotate: true
+  xy: 95, 39
+  size: 26, 13
+  orig: 26, 13
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 43, 15
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+yun
+  rotate: false
+  xy: 2, 98
+  size: 76, 37
+  orig: 76, 37
+  offset: 0, 0
+  index: -1
+yun_2
+  rotate: false
+  xy: 43, 67
+  size: 65, 29
+  orig: 65, 29
+  offset: 0, 0
+  index: -1

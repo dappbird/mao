@@ -1,0 +1,23 @@
+#     ssh root@42.192.84.224
+#     mysql -uroot -pMysql_brave.v587 -P3306 -h42.192.84.224 -Dbrave
+#     mysql -uroot -pMysql_brave.v587 -P3306 -h42.192.84.224 -Dyanzhong_test
+
+sudo rdcli -h 42.192.84.224 -p 6379 -a 8600766
+flushall
+flushdb 4
+
+
+
+
+
+#正式服
+ ssh root@120.26.68.58
+ mysql -uroot -pbrave_V587. -P3306 -h120.26.68.58 -Dbrave
+
+
+#redis
+ sudo rdcli -h 120.26.68.58 -p 6379 -a 8600766
+flushall
+
+#只删除指定的
+flushdb 4

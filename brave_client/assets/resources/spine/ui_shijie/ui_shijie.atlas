@@ -1,0 +1,27 @@
+
+ui_shijie.png
+size: 190,109
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sj_zhinan
+  rotate: false
+  xy: 106, 2
+  size: 37, 37
+  orig: 37, 37
+  offset: 0, 0
+  index: -1
+sz_di
+  rotate: false
+  xy: 2, 9
+  size: 102, 98
+  orig: 102, 98
+  offset: 0, 0
+  index: -1
+sz_ditu
+  rotate: false
+  xy: 106, 41
+  size: 82, 66
+  orig: 82, 66
+  offset: 0, 0
+  index: -1

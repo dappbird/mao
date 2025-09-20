@@ -1,0 +1,153 @@
+
+monster_14.png
+size: 601,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dun
+  rotate: true
+  xy: 342, 41
+  size: 69, 117
+  orig: 69, 117
+  offset: 0, 0
+  index: -1
+jiao_l_01
+  rotate: false
+  xy: 315, 34
+  size: 25, 30
+  orig: 25, 30
+  offset: 0, 0
+  index: -1
+jiao_l_02
+  rotate: false
+  xy: 315, 5
+  size: 23, 27
+  orig: 23, 27
+  offset: 0, 0
+  index: -1
+jiao_r_01
+  rotate: false
+  xy: 488, 9
+  size: 26, 30
+  orig: 26, 30
+  offset: 0, 0
+  index: -1
+jiao_r_02
+  rotate: false
+  xy: 537, 44
+  size: 22, 25
+  orig: 22, 25
+  offset: 0, 0
+  index: -1
+kuijia
+  rotate: false
+  xy: 144, 14
+  size: 69, 50
+  orig: 69, 50
+  offset: 0, 0
+  index: -1
+kuijia_l
+  rotate: true
+  xy: 215, 9
+  size: 55, 46
+  orig: 55, 46
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 2, 9
+  size: 140, 101
+  orig: 140, 101
+  offset: 0, 0
+  index: -1
+shou_l_01
+  rotate: false
+  xy: 426, 10
+  size: 29, 29
+  orig: 29, 29
+  offset: 0, 0
+  index: -1
+shou_l_02
+  rotate: false
+  xy: 392, 7
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+shou_l_03
+  rotate: false
+  xy: 561, 46
+  size: 22, 23
+  orig: 22, 23
+  offset: 0, 0
+  index: -1
+shou_l_04
+  rotate: true
+  xy: 342, 2
+  size: 37, 48
+  orig: 37, 48
+  offset: 0, 0
+  index: -1
+shou_r_01
+  rotate: false
+  xy: 457, 10
+  size: 29, 29
+  orig: 29, 29
+  offset: 0, 0
+  index: -1
+shou_r_02
+  rotate: false
+  xy: 544, 4
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+shou_r_03
+  rotate: false
+  xy: 516, 11
+  size: 26, 28
+  orig: 26, 28
+  offset: 0, 0
+  index: -1
+shou_r_04
+  rotate: true
+  xy: 537, 71
+  size: 39, 52
+  orig: 39, 52
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 461, 41
+  size: 69, 74
+  orig: 69, 74
+  offset: 0, 0
+  index: -1
+wuqi
+  rotate: true
+  xy: 144, 66
+  size: 44, 196
+  orig: 44, 196
+  offset: 0, 0
+  index: -1
+yanjing_l
+  rotate: false
+  xy: 585, 53
+  size: 11, 16
+  orig: 11, 16
+  offset: 0, 0
+  index: -1
+yanjing_r
+  rotate: false
+  xy: 584, 27
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 263, 14
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

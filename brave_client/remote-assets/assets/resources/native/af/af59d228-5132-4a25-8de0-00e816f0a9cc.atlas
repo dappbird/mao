@@ -1,0 +1,20 @@
+
+binghuan.png
+size: 339,258
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/bing
+  rotate: false
+  xy: 2, 2
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1
+images/guang
+  rotate: false
+  xy: 258, 181
+  size: 79, 75
+  orig: 79, 75
+  offset: 0, 0
+  index: -1

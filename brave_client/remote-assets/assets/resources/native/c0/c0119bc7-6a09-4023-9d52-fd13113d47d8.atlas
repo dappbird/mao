@@ -1,0 +1,55 @@
+
+tanxian.png
+size: 174,170
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daji0001
+  rotate: false
+  xy: 2, 124
+  size: 61, 44
+  orig: 61, 44
+  offset: 0, 0
+  index: -1
+daji0002
+  rotate: false
+  xy: 65, 124
+  size: 61, 44
+  orig: 61, 44
+  offset: 0, 0
+  index: -1
+daji0003
+  rotate: true
+  xy: 128, 107
+  size: 61, 44
+  orig: 61, 44
+  offset: 0, 0
+  index: -1
+daji0004
+  rotate: false
+  xy: 2, 78
+  size: 61, 44
+  orig: 61, 44
+  offset: 0, 0
+  index: -1
+daji0005
+  rotate: false
+  xy: 65, 78
+  size: 61, 44
+  orig: 61, 44
+  offset: 0, 0
+  index: -1
+l_jian
+  rotate: true
+  xy: 2, 2
+  size: 74, 77
+  orig: 74, 77
+  offset: 0, 0
+  index: -1
+r_jian
+  rotate: true
+  xy: 81, 2
+  size: 74, 77
+  orig: 74, 77
+  offset: 0, 0
+  index: -1

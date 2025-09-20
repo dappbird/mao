@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "3207a4af-a455-4f0c-839f-8f903b02d35b",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 672,
+  "height": 672,
+  "platformSettings": {},
+  "subMetas": {
+    "zhuanpan_quan_01": {
+      "ver": "1.0.4",
+      "uuid": "3a820650-9147-4cb8-a870-36e12d4c1e3e",
+      "rawTextureUuid": "3207a4af-a455-4f0c-839f-8f903b02d35b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 672,
+      "height": 672,
+      "rawWidth": 672,
+      "rawHeight": 672,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

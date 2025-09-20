@@ -1,0 +1,90 @@
+
+pet_14.png
+size: 142,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+erhuan_l
+  rotate: false
+  xy: 124, 47
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+erhuan_r
+  rotate: false
+  xy: 124, 64
+  size: 16, 19
+  orig: 16, 19
+  offset: 0, 0
+  index: -1
+shenti_1
+  rotate: true
+  xy: 104, 101
+  size: 38, 33
+  orig: 38, 33
+  offset: 0, 0
+  index: -1
+shenti_2
+  rotate: false
+  xy: 55, 50
+  size: 46, 38
+  orig: 46, 38
+  offset: 0, 0
+  index: -1
+shou_l
+  rotate: false
+  xy: 103, 37
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+shou_r
+  rotate: false
+  xy: 103, 60
+  size: 19, 23
+  orig: 19, 23
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 54, 4
+  size: 46, 44
+  orig: 46, 44
+  offset: 0, 0
+  index: -1
+toufa_03
+  rotate: false
+  xy: 2, 87
+  size: 51, 52
+  orig: 51, 52
+  offset: 0, 0
+  index: -1
+toufa_1
+  rotate: false
+  xy: 55, 90
+  size: 47, 49
+  orig: 47, 49
+  offset: 0, 0
+  index: -1
+toufa_2
+  rotate: true
+  xy: 2, 2
+  size: 31, 44
+  orig: 31, 44
+  offset: 0, 0
+  index: -1
+yan
+  rotate: false
+  xy: 104, 85
+  size: 28, 14
+  orig: 28, 14
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 35
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

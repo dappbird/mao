@@ -1,0 +1,20 @@
+{
+    "development": {
+        "sysloop": [
+            {
+                "id": "sysloop-1",
+                "time": "0/8 * * * * *",
+                "action": "MySystemCron.process"
+            }
+        ]
+    },
+    "production": {
+        "sysloop": [
+            {
+                "id": "sysloop-1",
+                "time": "0/8 * * * * *",
+                "action": "MySystemCron.process"
+            }
+        ]
+    }
+}

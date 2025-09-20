@@ -1,0 +1,118 @@
+
+shijieboss.png
+size: 2002,502
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chuansongmen_0000@2x
+  rotate: false
+  xy: 2, 252
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0001@2x
+  rotate: false
+  xy: 2, 2
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0002@2x
+  rotate: false
+  xy: 252, 252
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0003@2x
+  rotate: false
+  xy: 252, 2
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0004@2x
+  rotate: false
+  xy: 502, 252
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0005@2x
+  rotate: false
+  xy: 502, 2
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0006@2x
+  rotate: false
+  xy: 752, 252
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0007@2x
+  rotate: false
+  xy: 752, 2
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0008@2x
+  rotate: false
+  xy: 1002, 252
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0009@2x
+  rotate: false
+  xy: 1002, 2
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0010@2x
+  rotate: false
+  xy: 1252, 252
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0011@2x
+  rotate: false
+  xy: 1252, 2
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0012@2x
+  rotate: false
+  xy: 1502, 252
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0013@2x
+  rotate: false
+  xy: 1502, 2
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+chuansongmen_0014@2x
+  rotate: false
+  xy: 1752, 252
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+zhuan
+  rotate: false
+  xy: 1752, 16
+  size: 230, 234
+  orig: 230, 234
+  offset: 0, 0
+  index: -1

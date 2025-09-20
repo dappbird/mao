@@ -1,0 +1,34 @@
+
+ui_yingxiong.png
+size: 241,102
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yx_biyan
+  rotate: false
+  xy: 191, 16
+  size: 40, 25
+  orig: 40, 25
+  offset: 0, 0
+  index: -1
+yx_di
+  rotate: false
+  xy: 2, 2
+  size: 102, 98
+  orig: 102, 98
+  offset: 0, 0
+  index: -1
+yx_lian
+  rotate: true
+  xy: 191, 43
+  size: 57, 48
+  orig: 57, 48
+  offset: 0, 0
+  index: -1
+yx_toufa
+  rotate: false
+  xy: 106, 16
+  size: 83, 84
+  orig: 83, 84
+  offset: 0, 0
+  index: -1

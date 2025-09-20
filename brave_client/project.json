@@ -1,0 +1,8 @@
+{
+  "engine": "cocos2d-html5",
+  "packages": "packages",
+  "version": "2.4.5",
+  "name": "gameclient",
+  "id": "7c2b8dbb-7edd-46b4-82d2-84d17c80fb55",
+  "isNew": false
+}

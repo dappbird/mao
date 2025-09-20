@@ -1,0 +1,20 @@
+
+xinbinglingqu.png
+size: 536,407
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang
+  rotate: false
+  xy: 2, 2
+  size: 402, 403
+  orig: 402, 403
+  offset: 0, 0
+  index: -1
+guang_b
+  rotate: false
+  xy: 406, 277
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

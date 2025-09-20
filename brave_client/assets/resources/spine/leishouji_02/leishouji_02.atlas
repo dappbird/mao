@@ -1,0 +1,55 @@
+
+leishouji_02.png
+size: 183,281
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/d_1
+  rotate: false
+  xy: 104, 202
+  size: 77, 77
+  orig: 77, 77
+  offset: 0, 0
+  index: -1
+images/d_2
+  rotate: false
+  xy: 2, 2
+  size: 95, 87
+  orig: 95, 87
+  offset: 0, 0
+  index: -1
+images/d_3
+  rotate: false
+  xy: 2, 91
+  size: 99, 91
+  orig: 99, 91
+  offset: 0, 0
+  index: -1
+images/d_4
+  rotate: false
+  xy: 2, 184
+  size: 100, 95
+  orig: 100, 95
+  offset: 0, 0
+  index: -1
+images/dianqiu
+  rotate: false
+  xy: 99, 27
+  size: 43, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1
+images/dq_1
+  rotate: false
+  xy: 104, 135
+  size: 67, 65
+  orig: 67, 65
+  offset: 0, 0
+  index: -1
+images/dq_2
+  rotate: false
+  xy: 103, 68
+  size: 64, 65
+  orig: 64, 65
+  offset: 0, 0
+  index: -1

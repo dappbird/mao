@@ -1,0 +1,132 @@
+
+bingdong_02.png
+size: 312,545
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/0
+  rotate: false
+  xy: 2, 103
+  size: 89, 90
+  orig: 89, 90
+  offset: 0, 0
+  index: -1
+images/1
+  rotate: false
+  xy: 93, 195
+  size: 89, 90
+  orig: 89, 90
+  offset: 0, 0
+  index: -1
+images/2
+  rotate: false
+  xy: 93, 103
+  size: 89, 90
+  orig: 89, 90
+  offset: 0, 0
+  index: -1
+images/3
+  rotate: false
+  xy: 60, 11
+  size: 89, 90
+  orig: 89, 90
+  offset: 0, 0
+  index: -1
+images/4
+  rotate: false
+  xy: 184, 195
+  size: 89, 90
+  orig: 89, 90
+  offset: 0, 0
+  index: -1
+images/5
+  rotate: false
+  xy: 184, 103
+  size: 89, 90
+  orig: 89, 90
+  offset: 0, 0
+  index: -1
+images/6
+  rotate: false
+  xy: 2, 195
+  size: 89, 90
+  orig: 89, 90
+  offset: 0, 0
+  index: -1
+images/Fx_dabingkuai_08
+  rotate: false
+  xy: 2, 287
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+images/bing_01
+  rotate: false
+  xy: 275, 266
+  size: 35, 46
+  orig: 35, 46
+  offset: 0, 0
+  index: -1
+images/bing_02
+  rotate: false
+  xy: 194, 7
+  size: 55, 43
+  orig: 55, 43
+  offset: 0, 0
+  index: -1
+images/bing_03
+  rotate: false
+  xy: 260, 314
+  size: 42, 56
+  orig: 42, 56
+  offset: 0, 0
+  index: -1
+images/bing_04
+  rotate: false
+  xy: 260, 372
+  size: 31, 87
+  orig: 31, 87
+  offset: 0, 0
+  index: -1
+images/bing_05
+  rotate: false
+  xy: 275, 217
+  size: 28, 47
+  orig: 28, 47
+  offset: 0, 0
+  index: -1
+images/bing_06
+  rotate: false
+  xy: 194, 52
+  size: 54, 49
+  orig: 54, 49
+  offset: 0, 0
+  index: -1
+images/bing_07
+  rotate: false
+  xy: 151, 18
+  size: 41, 83
+  orig: 41, 83
+  offset: 0, 0
+  index: -1
+images/bing_08
+  rotate: false
+  xy: 251, 46
+  size: 44, 55
+  orig: 44, 55
+  offset: 0, 0
+  index: -1
+images/bing_09
+  rotate: false
+  xy: 260, 461
+  size: 41, 82
+  orig: 41, 82
+  offset: 0, 0
+  index: -1
+images/bing_10
+  rotate: false
+  xy: 2, 2
+  size: 56, 99
+  orig: 56, 99
+  offset: 0, 0
+  index: -1

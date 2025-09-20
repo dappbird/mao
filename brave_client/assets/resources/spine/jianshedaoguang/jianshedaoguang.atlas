@@ -1,0 +1,34 @@
+
+jianshedaoguang.png
+size: 519,223
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/dg_01
+  rotate: false
+  xy: 388, 96
+  size: 129, 125
+  orig: 129, 125
+  offset: 0, 0
+  index: -1
+images/dg_02
+  rotate: false
+  xy: 258, 29
+  size: 128, 192
+  orig: 128, 192
+  offset: 0, 0
+  index: -1
+images/dg_03
+  rotate: false
+  xy: 2, 2
+  size: 129, 219
+  orig: 129, 219
+  offset: 0, 0
+  index: -1
+images/dg_04
+  rotate: false
+  xy: 133, 8
+  size: 123, 213
+  orig: 123, 213
+  offset: 0, 0
+  index: -1

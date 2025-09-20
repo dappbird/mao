@@ -1,0 +1,277 @@
+{
+  "development": {
+    "connector": [
+      {
+        "id": "connector-1",
+        "host": "127.0.0.1",
+        "port": 3010,
+        "clientHost": "127.0.0.1",
+        "clientPort": 3020,
+        "frontend": true,
+        "args": " --inspect=0.0.0.0:3200"
+      },
+      {
+        "id": "connector-2",
+        "host": "127.0.0.1",
+        "port": 3011,
+        "clientHost": "127.0.0.1",
+        "clientPort": 3021,
+        "frontend": true,
+        "args": " --inspect=0.0.0.0:3201"
+      },
+      {
+        "id": "connector-3",
+        "host": "127.0.0.1",
+        "port": 3012,
+        "clientHost": "127.0.0.1",
+        "clientPort": 3022,
+        "frontend": true,
+        "args": " --inspect=0.0.0.0:3202"
+      },
+      {
+        "id": "connector-4",
+        "host": "127.0.0.1",
+        "port": 3013,
+        "clientHost": "127.0.0.1",
+        "clientPort": 3023,
+        "frontend": true,
+        "args": " --inspect=0.0.0.0:3203"
+      },
+      {
+        "id": "connector-5",
+        "host": "127.0.0.1",
+        "port": 3014,
+        "clientHost": "127.0.0.1",
+        "clientPort": 3024,
+        "frontend": true,
+        "args": " --inspect=0.0.0.0:3204"
+      },
+      {
+        "id": "connector-6",
+        "host": "127.0.0.1",
+        "port": 3015,
+        "clientHost": "127.0.0.1",
+        "clientPort": 3025,
+        "frontend": true,
+        "args": " --inspect=0.0.0.0:3205"
+      }
+    ],
+    "game": [
+      {
+        "id": "game-1",
+        "host": "127.0.0.1",
+        "port": 3030,
+        "args": " --inspect=0.0.0.0:3040"
+      }
+    ],
+    "data": [
+      {
+        "id": "data-1",
+        "host": "127.0.0.1",
+        "port": 3050,
+        "args": " --inspect=0.0.0.0:3060"
+      }
+    ],
+    "mysys": [
+      {
+        "id": "mysys-1",
+        "host": "127.0.0.1",
+        "port": 3070,
+        "args": " --inspect=0.0.0.0:3080"
+      }
+    ],
+    "battle": [
+      {
+        "id": "battle-1",
+        "host": "127.0.0.1",
+        "port": 3090,
+        "args": " --inspect=0.0.0.0:3100"
+      }
+    ],
+    "chat": [
+      {
+        "id": "chat-1",
+        "host": "127.0.0.1",
+        "port": 3110,
+        "args": " --inspect=0.0.0.0:3120"
+      },
+      {
+        "id": "chat-2",
+        "host": "127.0.0.1",
+        "port": 3111,
+        "args": " --inspect=0.0.0.0:3121"
+      },
+      {
+        "id": "chat-3",
+        "host": "127.0.0.1",
+        "port": 3112,
+        "args": " --inspect=0.0.0.0:3122"
+      }
+    ],
+    "chat_world": [
+      {
+        "id": "chat_world-1",
+        "host": "127.0.0.1",
+        "port": 3130,
+        "args": " --inspect=0.0.0.0:3140"
+      }
+    ],
+    "sysloop": [
+      {
+        "id": "sysloop-1",
+        "host": "127.0.0.1",
+        "port": 3150,
+        "args": " --inspect=0.0.0.0:3160"
+      }
+    ]
+  },
+  "production": {
+    "connector": [
+      {
+        "id": "connector-1",
+        "host": "127.0.0.1",
+        "port": 3010,
+        "clientHost": "127.0.0.1",
+        "clientPort": 3020,
+        "frontend": true
+      },
+      {
+        "id": "connector-2",
+        "host": "127.0.0.1",
+        "port": 3011,
+        "clientHost": "127.0.0.1",
+        "clientPort": 3021,
+        "frontend": true
+      },
+      {
+        "id": "connector-3",
+        "host": "127.0.0.1",
+        "port": 3012,
+        "clientHost": "127.0.0.1",
+        "clientPort": 3022,
+        "frontend": true
+      },
+      {
+        "id": "connector-4",
+        "host": "127.0.0.1",
+        "port": 3013,
+        "clientHost": "127.0.0.1",
+        "clientPort": 3023,
+        "frontend": true
+      },
+      {
+        "id": "connector-5",
+        "host": "127.0.0.1",
+        "port": 3014,
+        "clientHost": "127.0.0.1",
+        "clientPort": 3024,
+        "frontend": true
+      },
+      {
+        "id": "connector-6",
+        "host": "127.0.0.1",
+        "port": 3015,
+        "clientHost": "127.0.0.1",
+        "clientPort": 3025,
+        "frontend": true
+      }
+    ],
+    "game": [
+      {
+        "id": "game-1",
+        "host": "127.0.0.1",
+        "port": 3030,
+        "args": " --inspect=0.0.0.0:3040"
+      },
+      {
+        "id": "game-2",
+        "host": "127.0.0.1",
+        "port": 3031,
+        "args": " --inspect=0.0.0.0:3041"
+      },
+      {
+        "id": "game-3",
+        "host": "127.0.0.1",
+        "port": 3032,
+        "args": " --inspect=0.0.0.0:3042"
+      }
+    ],
+    "data": [
+      {
+        "id": "data-1",
+        "host": "127.0.0.1",
+        "port": 3050
+      }
+    ],
+    "mysys": [
+      {
+        "id": "mysys-1",
+        "host": "127.0.0.1",
+        "port": 3070
+      }
+    ],
+    "battle": [
+      {
+        "id": "battle-1",
+        "host": "127.0.0.1",
+        "port": 3090
+      },
+      {
+        "id": "battle-2",
+        "host": "127.0.0.1",
+        "port": 3091
+      },
+      {
+        "id": "battle-3",
+        "host": "127.0.0.1",
+        "port": 3092
+      },
+      {
+        "id": "battle-4",
+        "host": "127.0.0.1",
+        "port": 3093
+      },
+      {
+        "id": "battle-5",
+        "host": "127.0.0.1",
+        "port": 3094
+      },
+      {
+        "id": "battle-6",
+        "host": "127.0.0.1",
+        "port": 3095
+      }
+    ],
+    "chat": [
+      {
+        "id": "chat-1",
+        "host": "127.0.0.1",
+        "port": 3110
+      },
+      {
+        "id": "chat-2",
+        "host": "127.0.0.1",
+        "port": 3111
+      },
+      {
+        "id": "chat-3",
+        "host": "127.0.0.1",
+        "port": 3112
+      }
+    ],
+    "chat_world": [
+      {
+        "id": "chat_world-1",
+        "host": "127.0.0.1",
+        "port": 3130
+      }
+    ],
+    "sysloop": [
+      {
+        "id": "sysloop-1",
+        "host": "127.0.0.1",
+        "port": 3150
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+
+pet_19.png
+size: 233,54
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiao_l_01
+  rotate: false
+  xy: 200, 19
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+jiao_l_02
+  rotate: false
+  xy: 215, 8
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+jiao_r_01
+  rotate: false
+  xy: 215, 20
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+jiao_r_02
+  rotate: false
+  xy: 200, 3
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 82, 4
+  size: 64, 48
+  orig: 64, 48
+  offset: 0, 0
+  index: -1
+touke
+  rotate: false
+  xy: 2, 3
+  size: 78, 49
+  orig: 78, 49
+  offset: 0, 0
+  index: -1
+yan
+  rotate: false
+  xy: 200, 35
+  size: 31, 17
+  orig: 31, 17
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 148, 2
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

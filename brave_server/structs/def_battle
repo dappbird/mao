@@ -1,0 +1,177 @@
+
+class battle_fight_param {						//战斗参数
+	bool				is_crit;				//是否暴击
+}
+
+
+class battle_init_value	{						//战斗初始值
+	long				start_time;				//开始时间
+	map<uint16, battle_actor_init_value>	 init;	//各个角色初始值
+}
+
+
+
+class battle_actor_init_value	{				//战斗角色初始值
+	long				hp;						//血量
+	long				mana;					//蓝量
+}
+
+
+
+class battle_database {							//战斗数据记录
+	battle_report			report;				//战报
+	battle_records			record;				//记录
+	battle_result			result;				//结果
+}
+
+
+
+class battle_result {							//战斗结果
+	uint8					win_camp;			//胜利方
+	uint32					use_time;			//战斗耗时
+}
+
+
+
+class battle_report {							//战报
+	long					battle_id;			//战斗id
+	bool					run_in_client;		//客户端战斗
+	battle_report_info		info;				//信息
+	map<uint8, battle_report_camp>	camp;		//阵容
+}
+
+
+
+class battle_report_info {						//战报信息
+	uint8						report_type;	//战报类型
+	uint32						player_id;		//玩家id
+	long						start_time;		//战斗开始时间
+	uint32						stage_id;		//关卡id
+	uint32						kill_count;		//已杀怪物数量
+	uint32						monster_id;		//怪物id
+	bool						is_boss;		//boss
+
+	uint32						random_event_id;	//随机事件id
+	uint8						enemy_type;			//对手玩家类型
+	uint32						enemy_id;			//对手玩家id
+
+	uint32						arena_left_score;	//竞技场-左边分
+	uint32						arena_right_score;	//竞技场-右边分
+}
+
+
+
+class battle_report_camp {						//战报阵容
+	uint8						camp;			//阵营
+	list<uint32>				buff;			//buff
+	map<uint16, battle_report_role>	role;		//角色
+}
+
+
+
+class battle_report_role {						//战报角色
+	uint16				role_id;				//演员ID
+	battle_report_actor	actor;					//演员信息
+	map<uint32, uint32>	skill;					//技能
+	list<uint32>		math;					//属性
+}
+
+
+
+class battle_report_actor {						//战报演员
+	uint8				actor_type;				//类型
+	uint16				level;					//等级
+	string				model;					//模型
+	string				nickname;				//昵称
+	uint32				config_nickname;		//昵称配置ID
+	uint32				config_id;				//配置id
+	uint8				pet_pos;				//宠物站位 1 开始
+}
+
+
+
+class battle_records {							//战报
+	map<uint32, battle_record_frame> frame;		//帧集
+}
+
+
+class battle_record_frame {						//单帧战报
+	map<uint32, battle_record_item>	item;		//内容
+}
+
+
+class battle_record_item {						//战报内容
+	uint32				id;						//序号
+	uint16				bri_type;				//类型
+	string				content;				//内容
+}
+
+class bri_release_skill {						//战报-释放技能
+	uint16				actor_id;				//释放角色id
+	uint32				skill_id;				//技能id
+	uint32				skill_config_id;		//技能配置id
+	bool 				dribble;				//连击
+}
+
+class bri_number_update {						//战报-数值变更
+	uint16				actor_id;				//角色id
+	uint8				attr_type;				//属性类型
+	uint16				num_type;				//数值类型
+	long 				curv;					//当前值
+	long 				maxv;					//最大值
+	long 				updatev;				//变化值
+	long 				true_updatev;			//真实变化值
+	int8				fromType;				//来源类型
+	battle_fight_param	param;					//参数
+}
+
+
+class bri_skill_effect_base {					//战报-施法基础类
+	uint16				send_actor_id;			//释放角色id
+	uint16				recv_actor_id;			//接收角色id
+	uint32				skill_id;				//技能id
+	uint32				skill_config_id;		//技能配置id
+	uint32				effect_id;				//效果id(可能为0)
+	uint32				effect_config_id;		//效果配置id
+}
+
+
+class bri_skill_effect_add {					//战报-添加特效
+	bri_skill_effect_base	base;				//基础信息
+}
+
+
+class bri_common {								//简易指令
+	uint8				type;					//主类型
+	uint32				id;						//id
+	uint8				cmd;					//次类型
+	long				numv;					//数字参数
+	string				strv;					//字符串参数
+}
+
+
+class bri_dribble {								//战报-连击
+	bri_skill_effect_base 	base;				//基础信息
+	uint8				dribble_count;			//连击数
+	uint8				effect_type;			//效果类型
+}
+
+
+class bri_dodge {								//战报-闪避
+	bri_skill_effect_base 	base;				//基础信息
+}
+
+
+class bri_block {								//战报-格挡
+	bri_skill_effect_base 	base;				//基础信息
+	int32				ratio;					//格挡率 * 10000
+}
+
+
+class bri_crit {								//战报-暴击
+	bri_skill_effect_base 	base;				//基础信息
+	int32				crit;					//暴击率 * 10000
+}
+
+
+

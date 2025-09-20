@@ -1,0 +1,15 @@
+{
+  "__type__": "cc.Material",
+  "_name": "2d-gray-graphics",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "b1bd7ea3-4685-44c8-ac83-ee68b961483f"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "defines": {}
+    }
+  }
+}

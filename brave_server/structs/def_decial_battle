@@ -1,0 +1,8 @@
+
+
+
+
+class BL_actor {								//角色-ignore-
+	bool				isCrit;				//是否暴击
+}
+

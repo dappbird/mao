@@ -1,0 +1,41 @@
+
+liansuoshandian_02.png
+size: 1292,48
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+liansuoshandian_02_01
+  rotate: false
+  xy: 2, 2
+  size: 256, 44
+  orig: 256, 44
+  offset: 0, 0
+  index: -1
+liansuoshandian_02_02
+  rotate: false
+  xy: 260, 2
+  size: 256, 44
+  orig: 256, 44
+  offset: 0, 0
+  index: -1
+liansuoshandian_02_03
+  rotate: false
+  xy: 518, 2
+  size: 256, 44
+  orig: 256, 44
+  offset: 0, 0
+  index: -1
+liansuoshandian_02_04
+  rotate: false
+  xy: 776, 2
+  size: 256, 44
+  orig: 256, 44
+  offset: 0, 0
+  index: -1
+liansuoshandian_02_05
+  rotate: false
+  xy: 1034, 2
+  size: 256, 44
+  orig: 256, 44
+  offset: 0, 0
+  index: -1

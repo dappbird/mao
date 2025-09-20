@@ -1,0 +1,83 @@
+
+jiansheshouji.png
+size: 1237,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao_01
+  rotate: false
+  xy: 990, 32
+  size: 39, 38
+  orig: 39, 38
+  offset: 0, 0
+  index: -1
+bao_02
+  rotate: false
+  xy: 645, 12
+  size: 149, 150
+  orig: 149, 150
+  offset: 0, 0
+  index: -1
+bao_03
+  rotate: false
+  xy: 326, 5
+  size: 158, 157
+  orig: 158, 157
+  offset: 0, 0
+  index: -1
+bao_04
+  rotate: false
+  xy: 164, 4
+  size: 160, 158
+  orig: 160, 158
+  offset: 0, 0
+  index: -1
+bao_05
+  rotate: false
+  xy: 486, 4
+  size: 157, 158
+  orig: 157, 158
+  offset: 0, 0
+  index: -1
+bao_06
+  rotate: false
+  xy: 2, 2
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+bao_07
+  rotate: false
+  xy: 796, 15
+  size: 139, 147
+  orig: 139, 147
+  offset: 0, 0
+  index: -1
+bao_08
+  rotate: false
+  xy: 937, 72
+  size: 108, 90
+  orig: 108, 90
+  offset: 0, 0
+  index: -1
+bian_a
+  rotate: false
+  xy: 1047, 67
+  size: 95, 95
+  orig: 95, 95
+  offset: 0, 0
+  index: -1
+bian_b
+  rotate: false
+  xy: 1144, 71
+  size: 91, 91
+  orig: 91, 91
+  offset: 0, 0
+  index: -1
+yuan
+  rotate: false
+  xy: 937, 19
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1

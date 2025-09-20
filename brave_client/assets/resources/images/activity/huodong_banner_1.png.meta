@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "6f69da25-0dba-4018-bdff-8e5859b22173",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 750,
+  "height": 408,
+  "platformSettings": {},
+  "subMetas": {
+    "huodong_banner_1": {
+      "ver": "1.0.4",
+      "uuid": "00fe5217-1df6-45c6-945a-9bd4604308e5",
+      "rawTextureUuid": "6f69da25-0dba-4018-bdff-8e5859b22173",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 750,
+      "height": 408,
+      "rawWidth": 750,
+      "rawHeight": 408,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

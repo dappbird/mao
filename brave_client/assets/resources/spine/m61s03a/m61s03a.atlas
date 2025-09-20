@@ -1,0 +1,55 @@
+
+m61s03a.png
+size: 1288,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+06
+  rotate: false
+  xy: 1022, 22
+  size: 149, 124
+  orig: 149, 124
+  offset: 0, 0
+  index: -1
+07
+  rotate: false
+  xy: 828, 14
+  size: 192, 132
+  orig: 192, 132
+  offset: 0, 0
+  index: -1
+08
+  rotate: false
+  xy: 628, 5
+  size: 198, 141
+  orig: 198, 141
+  offset: 0, 0
+  index: -1
+09
+  rotate: false
+  xy: 421, 3
+  size: 205, 143
+  orig: 205, 143
+  offset: 0, 0
+  index: -1
+10
+  rotate: false
+  xy: 2, 2
+  size: 208, 144
+  orig: 208, 144
+  offset: 0, 0
+  index: -1
+11
+  rotate: false
+  xy: 212, 2
+  size: 207, 144
+  orig: 207, 144
+  offset: 0, 0
+  index: -1
+guangqiu_03
+  rotate: false
+  xy: 1173, 33
+  size: 113, 113
+  orig: 113, 113
+  offset: 0, 0
+  index: -1

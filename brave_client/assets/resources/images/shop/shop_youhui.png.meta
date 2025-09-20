@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "c56ea1d0-ae1a-4dac-8df9-c78bf559da86",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 64,
+  "height": 38,
+  "platformSettings": {},
+  "subMetas": {
+    "shop_youhui": {
+      "ver": "1.0.4",
+      "uuid": "a7e8fd55-c751-4b60-a77c-6a16fbe1d0f9",
+      "rawTextureUuid": "c56ea1d0-ae1a-4dac-8df9-c78bf559da86",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": 0,
+      "trimX": 1,
+      "trimY": 0,
+      "width": 63,
+      "height": 38,
+      "rawWidth": 64,
+      "rawHeight": 38,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

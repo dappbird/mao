@@ -1,0 +1,106 @@
+2.下载 mysql源安装包
+
+wget https://dev.mysql.com/get/mysql57-community-release-el7-11.noarch.rpm
+
+-bash: wget: 未找到命令
+
+我们先安装下wget
+
+yum -y install wget
+
+然后执行
+
+wget https://dev.mysql.com/get/mysql57-community-release-el7-11.noarch.rpm
+
+安装mysql源
+
+yum -y localinstall mysql57-community-release-el7-11.noarch.rpm
+
+3.在线安装Mysql
+
+yum -y install mysql-community-server
+
+下载的东西比较多 要稍微等会
+
+4.启动Mysql服务
+
+systemctl start mysqld
+
+5.设置开机启动
+
+systemctl enable mysqld
+
+systemctl daemon-reload
+
+6.修改root本地登录密码
+
+mysql安装完成之后，在/var/log/mysqld.log文件中给root生成了一个临时的默认密码。
+
+vim /var/log/mysqld.log
+
+
+
+这里的密码是：&<22n7t!dBg&
+
+接着进入MySQL：
+
+mysql -u root -p
+
+Enter password:
+
+输入临时密码 进入mysql命令行:
+
+//获取密码
+grep "password" /var/log/mysqld.log
+
+备注 mysql5.7默认密码策略要求密码必须是大小写字母数字特殊字母的组合，至少8位.下面演示重新设置这种策略
+
+修改策略(将策略要求置为LOW，长度要求置为1)
+
+set global validate_password_policy=0;
+
+set global validate_password_length=1;
+
+接着修改密码：
+
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'Mysql_brave.v587';
+
+
+
+7.设置允许远程登录
+
+Mysql默认不允许远程登录，我们需要设置下，并且防火墙开放3306端口；
+
+GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'Mysql_brave.v587' WITH GRANT OPTION;
+
+
+
+退出Mysql,开放3306端口；
+
+firewall-cmd --zone=public --add-port=3306/tcp --permanent
+
+firewall-cmd --reload
+
+
+远程连接
+mysql -uroot -pMysql_brave.v587 -P3306 -h42.192.84.224
+CREATE DATABASE brave;
+use brave;
+
+以后直接连接用
+
+mysql -uroot -pMysql_brave.v587 -P3306 -h42.192.84.224 -Dbrave
+
+
+
+
+//8。的备注
+mysql -uroot -p
+
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'brave_V587.';
+
+create user 'root'@'%' identified by 'brave_V587.';
+
+grant all privileges on *.* to 'root'@'%' with grant option;
+
+flush privileges;

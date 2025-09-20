@@ -1,0 +1,48 @@
+
+dianji.png
+size: 667,131
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/dianji
+  rotate: false
+  xy: 518, 35
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+images/guang_01
+  rotate: false
+  xy: 614, 78
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+images/guang_02
+  rotate: false
+  xy: 2, 2
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+images/guang_03
+  rotate: false
+  xy: 131, 2
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+images/guang_04
+  rotate: false
+  xy: 260, 2
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+images/guang_05
+  rotate: false
+  xy: 389, 2
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1

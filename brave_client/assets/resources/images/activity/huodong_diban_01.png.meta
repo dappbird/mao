@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "de64b2aa-64f3-4eca-b089-6c10a5f592b2",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 207,
+  "height": 310,
+  "platformSettings": {},
+  "subMetas": {
+    "huodong_diban_01": {
+      "ver": "1.0.4",
+      "uuid": "073698f7-8ad9-4b0f-b246-6803371ca328",
+      "rawTextureUuid": "de64b2aa-64f3-4eca-b089-6c10a5f592b2",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 207,
+      "height": 310,
+      "rawWidth": 207,
+      "rawHeight": 310,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

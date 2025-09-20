@@ -1,0 +1,90 @@
+
+monster_65.png
+size: 347,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chujiao_l_01
+  rotate: false
+  xy: 260, 2
+  size: 28, 25
+  orig: 28, 25
+  offset: 0, 0
+  index: -1
+chujiao_l_02
+  rotate: false
+  xy: 148, 2
+  size: 32, 23
+  orig: 32, 23
+  offset: 0, 0
+  index: -1
+chujiao_l_03
+  rotate: false
+  xy: 319, 3
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+chujiao_r_01
+  rotate: false
+  xy: 290, 2
+  size: 27, 25
+  orig: 27, 25
+  offset: 0, 0
+  index: -1
+chujiao_r_02
+  rotate: false
+  xy: 182, 2
+  size: 32, 23
+  orig: 32, 23
+  offset: 0, 0
+  index: -1
+chujiao_r_03
+  rotate: false
+  xy: 321, 86
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 248, 29
+  size: 71, 81
+  orig: 71, 81
+  offset: 0, 0
+  index: -1
+yanjing_a
+  rotate: false
+  xy: 104, 6
+  size: 42, 19
+  orig: 42, 19
+  offset: 0, 0
+  index: -1
+yanjing_b
+  rotate: false
+  xy: 216, 9
+  size: 42, 16
+  orig: 42, 16
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 10
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+zhaozi_01
+  rotate: true
+  xy: 104, 27
+  size: 83, 70
+  orig: 83, 70
+  offset: 0, 0
+  index: -1
+zhaozi_02
+  rotate: true
+  xy: 176, 27
+  size: 83, 70
+  orig: 83, 70
+  offset: 0, 0
+  index: -1

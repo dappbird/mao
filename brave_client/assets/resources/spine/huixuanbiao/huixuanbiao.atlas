@@ -1,0 +1,13 @@
+
+huixuanbiao.png
+size: 73,109
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/huixuanbiao
+  rotate: false
+  xy: 2, 2
+  size: 69, 105
+  orig: 69, 105
+  offset: 0, 0
+  index: -1

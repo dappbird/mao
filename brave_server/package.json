@@ -1,0 +1,35 @@
+{
+    "name": "brave",
+    "version": "0.0.1",
+    "private": false,
+    "bin": {
+        "$": "./dist/bin/app.js"
+    },
+    "main": "./dist/app",
+    "scripts": {
+        "start": "npm run build && cd dist && pinus start --env development",
+        "brave": "npm run build && cd dist && pinus start --env production",
+        "build": "node copy"
+    },
+    "dependencies": {
+        "@types/bluebird": "^3.5.19",
+        "@types/node": "8.10.54",
+        "@types/redis": "^2.8.31",
+        "bluebird": "^3.5.1",
+        "decimal.js": "^10.3.1",
+        "generic-pool": "^3.8.2",
+        "lzutf8": "^0.6.0",
+        "mysql": "^2.18.1",
+        "pinus": "1.4.12",
+        "redis": "^3.1.2",
+        "redis-connection-pool": "^1.7.4",
+        "reflect-metadata": "^0.1.10",
+        "source-map-support": "^0.5.0"
+    },
+    "devDependencies": {
+        "@types/mysql": "^2.15.19",
+        "cpy": "^8.1.0",
+        "tslint": "5.20.1",
+        "typescript": "3.7.3"
+    }
+}

@@ -1,0 +1,48 @@
+
+baoxiangkaiqi.png
+size: 897,398
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+choujiang_01_a
+  rotate: true
+  xy: 2, 2
+  size: 394, 403
+  orig: 394, 403
+  offset: 0, 0
+  index: -1
+choujiang_01_b
+  rotate: false
+  xy: 407, 58
+  size: 337, 338
+  orig: 337, 338
+  offset: 0, 0
+  index: -1
+guang
+  rotate: false
+  xy: 746, 122
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+guang_a
+  rotate: false
+  xy: 746, 252
+  size: 149, 144
+  orig: 149, 144
+  offset: 0, 0
+  index: -1
+xieguang
+  rotate: false
+  xy: 407, 20
+  size: 116, 36
+  orig: 116, 36
+  offset: 0, 0
+  index: -1
+xx
+  rotate: false
+  xy: 746, 58
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1

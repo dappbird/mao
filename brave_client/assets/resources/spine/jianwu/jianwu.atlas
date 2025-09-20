@@ -1,0 +1,202 @@
+
+jianwu.png
+size: 572,587
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/yingwu_01
+  rotate: false
+  xy: 2, 353
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_02
+  rotate: false
+  xy: 2, 353
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_03
+  rotate: false
+  xy: 116, 470
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_04
+  rotate: false
+  xy: 116, 470
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_05
+  rotate: false
+  xy: 2, 236
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_06
+  rotate: false
+  xy: 2, 236
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_07
+  rotate: false
+  xy: 116, 353
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_08
+  rotate: false
+  xy: 230, 470
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_09
+  rotate: false
+  xy: 2, 119
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_10
+  rotate: false
+  xy: 116, 236
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_11
+  rotate: false
+  xy: 230, 353
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_12
+  rotate: false
+  xy: 344, 470
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_13
+  rotate: false
+  xy: 2, 2
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_14
+  rotate: false
+  xy: 116, 119
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_15
+  rotate: false
+  xy: 230, 236
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_16
+  rotate: false
+  xy: 344, 353
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_17
+  rotate: false
+  xy: 458, 470
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_18
+  rotate: false
+  xy: 116, 2
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_19
+  rotate: false
+  xy: 230, 119
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_20
+  rotate: false
+  xy: 344, 236
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_21
+  rotate: false
+  xy: 458, 353
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_22
+  rotate: false
+  xy: 230, 2
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_23
+  rotate: false
+  xy: 344, 119
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_24
+  rotate: false
+  xy: 458, 236
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_25
+  rotate: false
+  xy: 344, 2
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_26
+  rotate: false
+  xy: 458, 119
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_27
+  rotate: false
+  xy: 458, 2
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1
+images/yingwu_28
+  rotate: false
+  xy: 2, 470
+  size: 112, 115
+  orig: 112, 115
+  offset: 0, 0
+  index: -1

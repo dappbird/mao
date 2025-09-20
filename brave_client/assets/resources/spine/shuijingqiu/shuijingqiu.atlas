@@ -1,0 +1,34 @@
+
+shuijingqiu.png
+size: 408,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/qiu
+  rotate: false
+  xy: 136, 8
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+images/qiu_a
+  rotate: false
+  xy: 264, 25
+  size: 105, 109
+  orig: 105, 109
+  offset: 0, 0
+  index: -1
+images/qiu_b
+  rotate: false
+  xy: 2, 2
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1
+images/xing
+  rotate: false
+  xy: 371, 99
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "32b3d978-0065-4145-8541-a4430307ec62",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 143,
+  "height": 70,
+  "platformSettings": {},
+  "subMetas": {
+    "shop_xuanzhong": {
+      "ver": "1.0.4",
+      "uuid": "790a082d-f773-4723-acb8-c17e49841c30",
+      "rawTextureUuid": "32b3d978-0065-4145-8541-a4430307ec62",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 143,
+      "height": 70,
+      "rawWidth": 143,
+      "rawHeight": 70,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}
